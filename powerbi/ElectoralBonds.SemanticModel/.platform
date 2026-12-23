@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "ElectoralBonds"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "58a8af00-7d85-4686-be4f-58d00118d7eb"
+  }
+}

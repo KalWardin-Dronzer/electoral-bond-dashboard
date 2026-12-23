@@ -1,0 +1,12 @@
+relationship 518bf88c-f63c-52f4-8a5d-c1d02cc92f32
+	fromColumn: fact_purchase.purchase_date
+	toColumn: dim_date.date
+
+relationship 12930b90-1614-5197-a054-d668448c2ec8
+	fromColumn: fact_purchase.window_id
+	toColumn: dim_window.window_id
+
+relationship 2545fd4d-c699-5b48-9342-18927ae6ecf0
+	fromColumn: fact_purchase.buyer_id
+	toColumn: dim_buyer.buyer_id
+

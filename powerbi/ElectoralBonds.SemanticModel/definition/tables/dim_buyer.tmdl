@@ -1,0 +1,93 @@
+table dim_buyer
+	lineageTag: deb33f85-67d7-524f-a721-080b5a2adc2d
+
+	column buyer_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 968bb024-3584-531c-bcfe-3d8861b15301
+		summarizeBy: none
+		sourceColumn: buyer_id
+
+	column buyer_key
+		dataType: string
+		isHidden
+		lineageTag: 57c94b5d-a0b1-5f94-942f-5433703cef68
+		summarizeBy: none
+		sourceColumn: buyer_key
+
+	column buyer_name
+		dataType: string
+		lineageTag: dad4ec2f-0f39-5495-948d-8f42ca160f6a
+		summarizeBy: none
+		sourceColumn: buyer_name
+
+	column spellings
+		dataType: int64
+		formatString: #,0
+		lineageTag: da368a3e-931e-5976-8730-27c3f488ce6c
+		summarizeBy: sum
+		sourceColumn: spellings
+
+	column is_listed
+		dataType: string
+		lineageTag: 74659f8b-7290-5856-b108-365cb50e250f
+		summarizeBy: none
+		sourceColumn: is_listed
+
+	column listed_company
+		dataType: string
+		lineageTag: d8df7d1b-a030-5518-ac4e-46f3c7f78d21
+		summarizeBy: none
+		sourceColumn: listed_company
+
+	column nse_symbol
+		dataType: string
+		lineageTag: bca3de8a-f073-5a52-aded-c778fc056801
+		summarizeBy: none
+		sourceColumn: nse_symbol
+
+	column sector
+		dataType: string
+		lineageTag: 02070526-1a2c-5387-9a7d-8cbe99ad73b7
+		summarizeBy: none
+		sourceColumn: sector
+
+	column attribution
+		dataType: string
+		lineageTag: d22928a5-cfec-5c53-8d6a-add7aba3fca7
+		summarizeBy: none
+		sourceColumn: attribution
+
+	column size_band
+		dataType: string
+		lineageTag: 6760b502-7270-5edc-b5f8-6952404a0fc0
+		summarizeBy: none
+		sourceColumn: size_band
+
+	column first_window_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 39741dc5-714d-5167-95a6-81d35ab06b8d
+		summarizeBy: none
+		sourceColumn: first_window_id
+
+	column repeat_band
+		dataType: string
+		lineageTag: 899ab254-719e-5150-bf13-7e881f881178
+		summarizeBy: none
+		sourceColumn: repeat_band
+
+	partition dim_buyer = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_buyer.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"buyer_id", Int64.Type}, {"buyer_key", type text}, {"buyer_name", type text}, {"spellings", Int64.Type}, {"is_listed", type text}, {"listed_company", type text}, {"nse_symbol", type text}, {"sector", type text}, {"attribution", type text}, {"size_band", type text}, {"first_window_id", Int64.Type}, {"repeat_band", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

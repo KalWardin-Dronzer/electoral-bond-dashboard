@@ -1,0 +1,33 @@
+{
+  "name": "BondTheme",
+  "dataColors": [
+    "#1F4E79",
+    "#D9822B",
+    "#5B8DB8",
+    "#8A9BA8",
+    "#3C7A6B",
+    "#B5524A",
+    "#7A6A9B",
+    "#C2A24A"
+  ],
+  "foreground": "#1F2933",
+  "background": "#FFFFFF",
+  "tableAccent": "#1F4E79",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#1F2933"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 24,
+      "color": "#1F4E79"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#1F2933"
+    }
+  }
+}

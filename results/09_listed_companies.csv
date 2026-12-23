@@ -1,0 +1,115 @@
+listed_company,nse_symbol,sector,bonds,own_name_crore,subsidiary_crore,value_crore,rank_in_sector
+CESC Limited,CESC,Utilities,562,0.0,526.0,526.0,1
+Vedanta Limited,VEDL,Commodities,429,400.65,0.0,400.65,1
+Bharti Airtel Limited,BHARTIARTL,Telecommunication,253,198.0,37.0,235.0,1
+DLF Limited,DLF,Consumer Discretionary,170,0.0,170.0,170.0,1
+Hindalco Industries Limited,HINDALCO,Commodities,148,0.0,145.3,145.3,2
+JINDAL STEEL LIMITED,JINDALSTEL,Commodities,123,123.0,0.0,123.0,3
+Torrent Power Limited,TORNTPOWER,Utilities,210,106.5,0.0,106.5,2
+UPL Limited,UPL,Commodities,95,10.0,85.0,95.0,4
+IFB Agro Industries Limited,IFBAGRO,No sector label,95,92.3,0.0,92.3,1
+Dr. Reddy's Laboratories Limited,DRREDDY,Healthcare,84,84.0,0.0,84.0,1
+IRB Infrastructure Developers Limited,IRB,Industrials,84,0.0,84.0,84.0,1
+Torrent Pharmaceuticals Limited,TORNTPHARM,Healthcare,91,77.5,0.0,77.5,2
+PCBL Chemical Limited,PCBL,Commodities,75,75.0,0.0,75.0,5
+Natco Pharma Limited,NATCOPHARM,Healthcare,76,69.25,0.0,69.25,3
+NCC Limited,NCC,Industrials,60,60.0,0.0,60.0,2
+Divi's Laboratories Limited,DIVISLAB,Healthcare,55,55.0,0.0,55.0,4
+The Ramco Cements Limited,RAMCOCEM,Commodities,54,54.0,0.0,54.0,6
+Aurobindo Pharma Limited,AUROPHARMA,Healthcare,70,52.0,0.0,52.0,5
+Piramal Finance Limited,PIRAMALFIN,Financial Services,45,45.0,0.0,45.0,1
+Cipla Limited,CIPLA,Healthcare,41,39.2,0.0,39.2,6
+Genus Power Infrastructures Limited,GENUSPOWER,Industrials,43,38.5,0.0,38.5,3
+Grasim Industries Limited,GRASIM,Commodities,33,33.0,0.0,33.0,7
+Sun Pharmaceutical Industries Limited,SUNPHARMA,Healthcare,36,0.0,31.5,31.5,7
+Jindal Stainless Limited,JSL,Commodities,30,30.0,0.0,30.0,8
+Zydus Lifesciences Limited,ZYDUSLIFE,Healthcare,29,0.0,29.0,29.0,8
+Jindal Saw Limited,JINDALSAW,Industrials,29,29.0,0.0,29.0,4
+Welspun Corp Limited,WELCORP,Industrials,27,27.0,0.0,27.0,5
+Kalpataru Projects International Limited,KPIL,Industrials,30,25.5,0.0,25.5,6
+Mahindra & Mahindra Limited,M&M,Consumer Discretionary,25,25.0,0.0,25.0,2
+Authum Investment & Infrastructure Limited,AIIL,Financial Services,25,25.0,0.0,25.0,2
+Mankind Pharma Limited,MANKIND,Healthcare,24,24.0,0.0,24.0,9
+Vardhman Textiles Limited,VTL,Consumer Discretionary,65,22.25,0.0,22.25,3
+WPIL Limited,WPIL,Industrials,22,22.0,0.0,22.0,7
+JK Cement Limited,JKCEMENT,Commodities,119,20.0,0.0,20.0,9
+Embassy Developments Limited,EMBDL,Consumer Discretionary,20,0.0,20.0,20.0,4
+Hero MotoCorp Limited,HEROMOTOCO,Consumer Discretionary,20,20.0,0.0,20.0,4
+Maruti Suzuki India Limited,MARUTI,Consumer Discretionary,20,20.0,0.0,20.0,4
+Bajaj Finance Limited,BAJFINANCE,Financial Services,20,20.0,0.0,20.0,3
+Finolex Cables Limited,FINCABLES,Industrials,20,20.0,0.0,20.0,8
+Bajaj Auto Limited,BAJAJ-AUTO,Consumer Discretionary,27,18.0,0.0,18.0,7
+Lupin Limited,LUPIN,Healthcare,18,18.0,0.0,18.0,10
+Kitex Garments Limited,KITEX,Consumer Discretionary,16,16.0,0.0,16.0,8
+Prestige Estates Projects Limited,PRESTIGE,Consumer Discretionary,15,5.0,10.0,15.0,9
+Welspun Living Limited,WELSPUNLIV,Consumer Discretionary,15,15.0,0.0,15.0,9
+Alkem Laboratories Limited,ALKEM,Healthcare,15,15.0,0.0,15.0,11
+Goodluck India Limited,GOODLUCK,Industrials,24,15.0,0.0,15.0,9
+JK Lakshmi Cement Limited,JKLAKSHMI,No sector label,23,14.0,0.0,14.0,2
+IPCA Laboratories Limited,IPCALAB,Healthcare,27,13.5,0.0,13.5,12
+Welspun Enterprises Limited,WELENT,Industrials,13,13.0,0.0,13.0,10
+Indus Towers Limited,INDUSTOWER,Telecommunication,12,12.0,0.0,12.0,2
+KEC International Limited,KEC,Industrials,11,11.0,0.0,11.0,11
+Best Agrolife Limited,BESTAGRO,Commodities,10,10.0,0.0,10.0,10
+Nuvoco Vistas Corporation Limited,NUVOCO,Commodities,10,10.0,0.0,10.0,10
+TVS Motor Company Limited,TVSMOTOR,Consumer Discretionary,10,10.0,0.0,10.0,11
+Bajaj Holdings & Investment Limited,BAJAJHLDNG,Financial Services,10,10.0,0.0,10.0,4
+KNR Constructions Limited,KNRCON,Industrials,10,10.0,0.0,10.0,12
+Cyient Limited,CYIENT,Information Technology,10,10.0,0.0,10.0,1
+DCM Shriram Limited,DCMSHRIRAM,No sector label,10,10.0,0.0,10.0,3
+Glenmark Pharmaceuticals Limited,GLENMARK,Healthcare,21,9.75,0.0,9.75,13
+Arvind Limited,ARVIND,Consumer Discretionary,9,9.0,0.0,9.0,12
+SHREE CEMENT LIMITED,SHREECEM,Commodities,12,7.5,0.0,7.5,12
+Trident Limited,TRIDENT,Consumer Discretionary,7,7.0,0.0,7.0,13
+Capacit'e Infraprojects Limited,CAPACITE,No sector label,7,7.0,0.0,7.0,4
+ITC Limited,ITC,Fast Moving Consumer Goods,46,6.5575,0.0,6.5575,1
+FORCE MOTORS LTD,FORCEMOT,Consumer Discretionary,23,6.35,0.0,6.35,14
+CEAT Limited,CEATLTD,Consumer Discretionary,6,6.0,0.0,6.0,15
+GK Energy Limited,GKENERGY,No sector label,6,6.0,0.0,6.0,5
+Patel Engineering Limited,PATELENG,No sector label,60,6.0,0.0,6.0,5
+Sandur Manganese & Iron Ores Limited,SANDUMA,Commodities,11,5.6,0.0,5.6,13
+Sarda Energy & Minerals Limited,SARDAEN,Commodities,5,5.0,0.0,5.0,14
+Radico Khaitan Limited,RADICO,Fast Moving Consumer Goods,5,5.0,0.0,5.0,2
+Augmont Enterprises Limited,AUGMONT,No sector label,5,5.0,0.0,5.0,7
+G R Infraprojects Limited,GRINFRA,No sector label,5,5.0,0.0,5.0,7
+Keystone Realtors Limited,RUSTOMJEE,No sector label,50,5.0,0.0,5.0,7
+Star Cement Limited,STARCEMENT,No sector label,14,0.0,5.0,5.0,7
+InterGlobe Aviation Limited,INDIGO,Services,5,5.0,0.0,5.0,1
+The India Cements Limited,INDIACEM,Commodities,4,4.0,0.0,4.0,15
+Ajanta Pharma Limited,AJANTPHARM,Healthcare,4,4.0,0.0,4.0,14
+India Glycols Limited,INDIAGLYCO,Fast Moving Consumer Goods,21,3.99,0.0,3.99,3
+Jindal Poly Films Limited,JINDALPOLY,No sector label,8,3.5,0.0,3.5,11
+Apollo Tyres Limited,APOLLOTYRE,Consumer Discretionary,3,3.0,0.0,3.0,16
+PVR INOX Limited,PVRINOX,Consumer Discretionary,12,3.0,0.0,3.0,16
+Muthoot Finance Limited,MUTHOOTFIN,Financial Services,30,3.0,0.0,3.0,5
+Granules India Limited,GRANULES,Healthcare,3,3.0,0.0,3.0,15
+Piramal Pharma Limited,PPLPHARMA,Healthcare,3,3.0,0.0,3.0,15
+Zensar Technologies Limited,ZENSARTECH,Information Technology,3,3.0,0.0,3.0,2
+Maral Overseas Limited,MARALOVER,No sector label,3,3.0,0.0,3.0,12
+RPSG VENTURES LIMITED,RPSGVENT,No sector label,3,3.0,0.0,3.0,12
+Supreme Industries Limited,SUPREMEIND,Industrials,23,2.75,0.0,2.75,13
+Ratnamani Metals & Tubes Limited,RATNAMANI,Industrials,7,2.5,0.0,2.5,14
+Sagar Cements Limited,SAGCEM,No sector label,25,2.5,0.0,2.5,14
+Lumax Industries Limited,LUMAXIND,Consumer Discretionary,2,2.0,0.0,2.0,18
+Balrampur Chini Mills Limited,BALRAMCHIN,Fast Moving Consumer Goods,2,2.0,0.0,2.0,4
+Edelweiss Financial Services Limited,EDELWEISS,Financial Services,20,0.0,2.0,2.0,6
+The Anup Engineering Limited,ANUP,No sector label,2,2.0,0.0,2.0,15
+Associated Alcohols & Breweries Ltd.,ASALCBR,No sector label,2,2.0,0.0,2.0,15
+Dalmia Bharat Sugar and Industries Limited,DALMIASUG,No sector label,2,2.0,0.0,2.0,15
+Pearl Global Industries Limited,PGIL,Consumer Discretionary,16,1.6,0.0,1.6,19
+Aditya Birla Real Estate Limited,ABREL,Consumer Discretionary,1,1.0,0.0,1.0,20
+Jubilant Pharmova Limited,JUBLPHARMA,Healthcare,1,1.0,0.0,1.0,17
+Tega Industries Limited,TEGA,Industrials,10,1.0,0.0,1.0,15
+Tech Mahindra Limited,TECHM,Information Technology,1,1.0,0.0,1.0,3
+Panacea Biotec Limited,PANACEABIO,No sector label,1,0.0,1.0,1.0,18
+Som Distilleries & Breweries Limited,SDBL,No sector label,1,1.0,0.0,1.0,18
+Sree Rayalaseema Hi-Strength Hypo Limited,SRHHYPOLTD,No sector label,1,1.0,0.0,1.0,18
+JK Paper Limited,JKPAPER,Commodities,5,0.5,0.0,0.5,16
+GHCL Limited,GHCL,No sector label,5,0.5,0.0,0.5,21
+Goa Carbon Limited,GOACARBON,No sector label,5,0.5,0.0,0.5,21
+RMC Switchgears Limited,RMC,No sector label,5,0.5,0.0,0.5,21
+Sula Vineyards Limited,SULA,No sector label,7,0.25,0.0,0.25,24
+KRBL Limited,KRBL,Fast Moving Consumer Goods,2,0.2,0.0,0.2,5
+MRF Limited,MRF,Consumer Discretionary,6,0.15,0.0,0.15,21
+R R Kabel Limited,RRKABEL,Industrials,2,0.02,0.0,0.02,16
+Grauer & Weil India Limited,GRAUWEIL,No sector label,1,0.01,0.0,0.01,25

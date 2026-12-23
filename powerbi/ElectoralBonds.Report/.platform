@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "ElectoralBonds"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e2f90e3b-b532-46d9-86a2-922d1e118e68"
+  }
+}

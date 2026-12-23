@@ -1,0 +1,35 @@
+table match_decisions
+	lineageTag: 672c6b81-922b-592f-b919-bba57d7ba2d1
+
+	column decision
+		dataType: string
+		lineageTag: 32fbb2d8-a90f-54f0-bf15-9d18c2edd071
+		summarizeBy: none
+		sourceColumn: decision
+
+	column purchasers
+		dataType: int64
+		formatString: #,0
+		lineageTag: bc023e7e-0b37-5663-b0a4-84d6ecb45ee9
+		summarizeBy: sum
+		sourceColumn: purchasers
+
+	column value_crore
+		dataType: double
+		formatString: #,0
+		lineageTag: 03e3c544-bdfc-56d3-9f80-a588e89f74da
+		summarizeBy: sum
+		sourceColumn: value_crore
+
+	partition match_decisions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\match_decisions.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"decision", type text}, {"purchasers", Int64.Type}, {"value_crore", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

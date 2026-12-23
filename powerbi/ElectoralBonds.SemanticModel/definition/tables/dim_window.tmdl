@@ -1,0 +1,55 @@
+table dim_window
+	lineageTag: e9d30095-b9a5-5487-8a20-7cd84ffd845b
+
+	column window_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0cf28658-5a10-52e8-a607-6f65c84b02b0
+		summarizeBy: none
+		sourceColumn: window_id
+
+	column window_label
+		dataType: string
+		lineageTag: 7666f5b9-c436-5d50-8c5a-072d13a77063
+		summarizeBy: none
+		sourceColumn: window_label
+		sortByColumn: window_id
+
+	column first_day
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 0714b3bd-b9d9-5ea8-9312-300089e6b20f
+		summarizeBy: none
+		sourceColumn: first_day
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column last_day
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: aceac839-1771-5c86-bfa9-5905051dacce
+		summarizeBy: none
+		sourceColumn: last_day
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column purchase_days
+		dataType: int64
+		formatString: #,0
+		lineageTag: 5948c6dc-0f8b-54de-a2c1-fa1eb8a53a5f
+		summarizeBy: none
+		sourceColumn: purchase_days
+
+	partition dim_window = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_window.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"window_id", Int64.Type}, {"window_label", type text}, {"first_day", type date}, {"last_day", type date}, {"purchase_days", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

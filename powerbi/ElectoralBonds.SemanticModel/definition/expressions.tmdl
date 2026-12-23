@@ -1,0 +1,6 @@
+/// Folder that holds the CSV files written by build.py. Change it if you move the project.
+expression DataFolder = "C:\bond-dashboard\model_data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 407ce636-120a-5606-b492-7c0345cf02bb
+
+	annotation PBI_ResultType = Text
+

@@ -1,0 +1,1236 @@
+buyer_id,buyer_key,buyer_name,spellings,is_listed,listed_company,nse_symbol,sector,attribution,size_band,first_window_id,repeat_band
+1,FUTUREGAMINGANDHOTELSERVICES,Future Gaming and Hotel Services,3,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,6,4+ windows
+2,MEGHAENGINEERINGANDINFRASTRUCTURES,Megha Engineering & Infrastructures,3,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,1,4+ windows
+3,QWIKSUPPLYCHAIN,Qwik Supply Chain,1,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,11,2-3 windows
+4,VEDANTA,Vedanta,2,Yes,Vedanta Limited,VEDL,Commodities,In its own name,1. Rs 100 crore or more,1,4+ windows
+5,HALDIAENERGY,Haldia Energy,1,Yes,CESC Limited,CESC,Utilities,Through a subsidiary,1. Rs 100 crore or more,2,4+ windows
+6,ESSELMININGANDINDS,Essel Mining and Industries,1,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,1,4+ windows
+7,WESTERNUPPOWERTRANSMISSIONCOMPANY,Western UP Power Transmission,1,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,20,2-3 windows
+8,BHARTIAIRTEL,Bharti Airtel,2,Yes,Bharti Airtel Limited,BHARTIARTL,Telecommunication,In its own name,1. Rs 100 crore or more,1,4+ windows
+9,KEVENTERFOODPARKINFRA,Keventer Foodpark Infra,1,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,1,2-3 windows
+10,MKJENTERPRISES,MKJ Enterprises,2,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,4,4+ windows
+11,MADANLAL,Madanlal Ltd,1,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,2,1 window
+12,YASHODASUPERSPECIALITYHOSPITAL,Yashoda Super Speciality Hospital,1,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,10,4+ windows
+13,UTKALALUMINAINTERNATIONAL,Utkal Alumina International,2,Yes,Hindalco Industries Limited,HINDALCO,Commodities,Through a subsidiary,1. Rs 100 crore or more,1,4+ windows
+14,DLFCOMMERCIALDEVELOPERS,DLF Commercial Developers,1,Yes,DLF Limited,DLF,Consumer Discretionary,Through a subsidiary,1. Rs 100 crore or more,4,4+ windows
+15,JINDALSTEELANDPOWER,Jindal Steel and Power,1,Yes,JINDAL STEEL LIMITED,JINDALSTEL,Commodities,In its own name,1. Rs 100 crore or more,14,4+ windows
+16,BGSHIRKECONSTRUCTIONTECHNOLOGY,B G Shirke Construction Technology,2,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,2,4+ windows
+17,DHARIWALINFRASTRUCTURE,Dhariwal Infrastructure,1,Yes,CESC Limited,CESC,Utilities,Through a subsidiary,1. Rs 100 crore or more,9,4+ windows
+18,TORRENTPOWER,Torrent Power,2,Yes,Torrent Power Limited,TORNTPOWER,Utilities,In its own name,1. Rs 100 crore or more,2,4+ windows
+19,BIRLACARBONINDIA,Birla Carbon India,1,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,16,2-3 windows
+20,CHENNAIGREENWOODS,Chennai Green Woods,1,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,11,2-3 windows
+21,RUNGTASONS,Rungta Sons,1,No,Not a listed company,,Not a listed company,Not a listed company,1. Rs 100 crore or more,8,2-3 windows
+22,IFBAGROINDUSTRIES,IFB Agro Industries,1,Yes,IFB Agro Industries Limited,IFBAGRO,No sector label,In its own name,2. Rs 10 to 100 crore,10,4+ windows
+23,AVEESTRADINGFINANCE,Avees Trading Finance,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,10,4+ windows
+24,DRREDDYSLABORATORIES,Dr. Reddy's Laboratories,2,Yes,Dr. Reddy's Laboratories Limited,DRREDDY,Healthcare,In its own name,2. Rs 10 to 100 crore,2,4+ windows
+25,PRARAMBHSECURITIESPRIVATELIMITEDPROPRIET,PRARAMBH SECURITIES PVT LTDPROPRIET,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,11,2-3 windows
+26,TORRENTPHARMACEUTICALS,Torrent Pharmaceuticals,2,Yes,Torrent Pharmaceuticals Limited,TORNTPHARM,Healthcare,In its own name,2. Rs 10 to 100 crore,2,4+ windows
+27,NATCOPHARMA,NATCO PHARMA LTD,2,Yes,Natco Pharma Limited,NATCOPHARM,Healthcare,In its own name,2. Rs 10 to 100 crore,4,4+ windows
+28,RASHMICEMENT,RASHMI CEMENT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,10,4+ windows
+29,SRISIDDHARTHINFRATECHANDSERVICES,SRI SIDDHARTH INFRATECH AND SERVICES I P,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,15,2-3 windows
+30,INFINAFINANCE,INFINA FINANCE PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,4,2-3 windows
+31,NCC,NCC LIMITED,1,Yes,NCC Limited,NCC,Industrials,In its own name,2. Rs 10 to 100 crore,4,2-3 windows
+32,DIVISLABORATORIES,DIVI S LABORATORIES LIMITED,1,Yes,Divi's Laboratories Limited,DIVISLAB,Healthcare,In its own name,2. Rs 10 to 100 crore,19,2-3 windows
+33,NAVAYUGAENGINEERINGCOMPANY,NAVAYUGA ENGINEERING COMPANY LIMITED,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,1,2-3 windows
+34,THERAMCOCEMENTS,THE RAMCO CEMENTS LIMITED,1,Yes,The Ramco Cements Limited,RAMCOCEM,Commodities,In its own name,2. Rs 10 to 100 crore,14,4+ windows
+35,MODERNROADMAKERS,MODERN ROAD MAKERS PVT. LTD.,2,Yes,IRB Infrastructure Developers Limited,IRB,Industrials,Through a subsidiary,2. Rs 10 to 100 crore,1,4+ windows
+36,AUROBINDOPHARMA,AUROBINDO PHARMA LIMITED,2,Yes,Aurobindo Pharma Limited,AUROPHARMA,Healthcare,In its own name,2. Rs 10 to 100 crore,8,4+ windows
+37,UNITEDPHOSPHORUSINDIALLP,UNITED PHOSPHORUS INDIA LLP,1,Yes,UPL Limited,UPL,Commodities,Through a subsidiary,2. Rs 10 to 100 crore,15,1 window
+38,TRANSWAYSEXIM,TRANSWAYS EXIM PRIVATE LIMITED,3,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,7,4+ windows
+39,MSSNMOHANTY,MS S N MOHANTY,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,5,4+ windows
+40,PCBL,PCBL LIMITED,1,Yes,PCBL Chemical Limited,PCBL,Commodities,In its own name,2. Rs 10 to 100 crore,13,4+ windows
+41,RITHWIKPROJECTS,RITHWIK PROJECTS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,17,2-3 windows
+42,SASMALINFRASTRUCTURE,SASMAL INFRASTRUCTURE PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,2-3 windows
+43,LAXMICIVILENGINEERINGSERVICESPR,LAXMI CIVIL ENGINEERING SERVICES PR,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,18,2-3 windows
+44,PHLFINIVEST,PHL FINIVEST PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,1,1 window
+45,SEPCPOWERPRIVATELIMITEDOPERATIONRETEN,SEPC POWER PVT LTD OPERATION RETEN,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+46,SHIRDISAIELECTRICALS,SHIRDI SAI ELECTRICALS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,22,1 window
+47,CIPLA,CIPLA LIMITED,2,Yes,Cipla Limited,CIPLA,Healthcare,In its own name,2. Rs 10 to 100 crore,3,2-3 windows
+48,BHARTITELEMEDIA,BHARTI TELEMEDIA LIMITED,1,Yes,Bharti Airtel Limited,BHARTIARTL,Telecommunication,Through a subsidiary,2. Rs 10 to 100 crore,8,2-3 windows
+49,LAKSHMINIWASMITTAL,LAKSHMI NIWAS MITTAL,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,1,1 window
+50,NEXGDEVICES,NEXG DEVICES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,2-3 windows
+51,PIRAMALENTERPRISES,PIRAMAL ENTERPRISES LIMITED,2,Yes,Piramal Finance Limited,PIRAMALFIN,Financial Services,In its own name,2. Rs 10 to 100 crore,1,2-3 windows
+52,SAFALGOYALREALTYLLP,SAFAL GOYAL REALTY LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+53,SWALCORPORATION,SWAL CORPORATION LIMITED,1,Yes,UPL Limited,UPL,Commodities,Through a subsidiary,2. Rs 10 to 100 crore,2,2-3 windows
+54,ULTRATECHCEMENT,ULTRATECHCEMENTSLTD,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,4,4+ windows
+55,CRESCENTPOWER,CRESCENT POWER LTD,1,Yes,CESC Limited,CESC,Utilities,Through a subsidiary,2. Rs 10 to 100 crore,5,4+ windows
+56,GENUSPOWERINFRASTRUCTURES,GENUS POWER INFRASTRUCTURES LIMITED,2,Yes,Genus Power Infrastructures Limited,GENUSPOWER,Industrials,In its own name,2. Rs 10 to 100 crore,6,4+ windows
+57,GRASIMINDUSTRIES,GRASIM INDUSTRIES LTD,1,Yes,Grasim Industries Limited,GRASIM,Commodities,In its own name,2. Rs 10 to 100 crore,1,2-3 windows
+58,LCCPROJECTS,LCCPROJECTSPRIVATELIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,18,2-3 windows
+59,SUNPHARMALABORATORIES,SUN PHARMA LABORATORIES LIMTED,2,Yes,Sun Pharmaceutical Industries Limited,SUNPHARMA,Healthcare,Through a subsidiary,2. Rs 10 to 100 crore,1,2-3 windows
+60,KAMNACREDITSANDPROMOTORS,KAMNA CREDITS AND PROMOTORS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,11,2-3 windows
+61,PENGUINTRADINGANDAGENCIES,PENGUIN TRADING & AGENCIES LIMITED,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,5,4+ windows
+62,APARNAFARMSANDESTATESLLP,APARNA FARMS AND ESTATES LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,20,2-3 windows
+63,APCOINFRATECH,APCO INFRATECH PRIVATE LIMITED,3,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,5,2-3 windows
+64,HETERODRUGS,HETERO DRUGS LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,12,2-3 windows
+65,HONEYWELLPROPERTIES,HONEYWELL PROPERTIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,1 window
+66,JINDALSTAINLESS,JINDAL STAINLESS LTD,1,Yes,Jindal Stainless Limited,JSL,Commodities,In its own name,2. Rs 10 to 100 crore,13,2-3 windows
+67,PHILLIPSCARBONBLACK,PHILLIPS CARBON BLACK LIMITED,1,Yes,PCBL Chemical Limited,PCBL,Commodities,In its own name,2. Rs 10 to 100 crore,8,1 window
+68,JINDALSAW,JINDAL SAW LIMITED,1,Yes,Jindal Saw Limited,JINDALSAW,Industrials,In its own name,2. Rs 10 to 100 crore,5,2-3 windows
+69,ZYDUSHEALTHCARE,ZYDUS HEALTHCARE LIMITED,1,Yes,Zydus Lifesciences Limited,ZYDUSLIFE,Healthcare,Through a subsidiary,2. Rs 10 to 100 crore,14,2-3 windows
+70,WESTWELLGASES,WESTWELL GASES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,13,4+ windows
+71,AVEESTRADINGANDFINANCE,AVEES TRADING & FINANCE PVT LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,3,2-3 windows
+72,KAYPEEENTERPRISES,KAYPEE ENTERPRISES,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,1,4+ windows
+73,RASHMIMETALIKS,RASHMI METALIKS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,10,2-3 windows
+74,WELSPUNCORP,WELSPUN CORP LTD,2,Yes,Welspun Corp Limited,WELCORP,Industrials,In its own name,2. Rs 10 to 100 crore,2,4+ windows
+75,MSNPHARMACHEM,MSN PHARMACHEM PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,12,2-3 windows
+76,KALPATARUPROJECTSINTERNATIONAL,KALPATARU PROJECTS INTERNATIONAL LIMITED,1,Yes,Kalpataru Projects International Limited,KPIL,Industrials,In its own name,2. Rs 10 to 100 crore,18,2-3 windows
+77,AUTHUMINVESTMENTANDINFRASTRUCTURE,AUTHUM INVESTMENT AND INFRASTRUCTURE LTD,1,Yes,Authum Investment & Infrastructure Limited,AIIL,Financial Services,In its own name,2. Rs 10 to 100 crore,12,2-3 windows
+78,DLFLUXURYHOMES,DLF LUXURY HOMES LIMITED,1,Yes,DLF Limited,DLF,Consumer Discretionary,Through a subsidiary,2. Rs 10 to 100 crore,4,2-3 windows
+79,HETEROLABS,HETERO LABS LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,12,2-3 windows
+80,HONOURLAB,HONOUR LAB LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,12,2-3 windows
+81,INORBITMALLSINDIA,INORBIT MALLS INDIA PRIVATE LIMIT,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,13,2-3 windows
+82,IRBMPEXPRESSWAY,IRB MP EXPRESSWAY PRIVATE LIMITED,1,Yes,IRB Infrastructure Developers Limited,IRB,Industrials,Through a subsidiary,2. Rs 10 to 100 crore,19,1 window
+83,KRRAJAJT,K R RAJA JT,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+84,LAXMIDASVALLABHDASASMITAMERCHA,LAXMIDAS VALLABHDAS ASMITA MERCHA,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+85,MAATHAPROJECTSLLP,MAATHA PROJECTS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,15,2-3 windows
+86,MAHINDRAANDMAHINDRA,MAHINDRA & MAHINDRA LTD,1,Yes,Mahindra & Mahindra Limited,M&M,Consumer Discretionary,In its own name,2. Rs 10 to 100 crore,17,1 window
+87,PRATHMESHCONSTRUCTION,PRATHMESH CONSTRUCTION,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+88,MYHOMEINFRASTRUCTURES,MY HOME INFRASTRUCTURES PRIVATE LI,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,19,2-3 windows
+89,NSLSEZHYDERABAD,NSL SEZ(HYDERABAD) PRIVATE LIMITED,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,14,2-3 windows
+90,MANKINDPHARMA,MANKIND PHARMA LIMITED,1,Yes,Mankind Pharma Limited,MANKIND,Healthcare,In its own name,2. Rs 10 to 100 crore,15,1 window
+91,VARDHMANTEXTILES,VARDHMAN TEXTILES LTD,2,Yes,Vardhman Textiles Limited,VTL,Consumer Discretionary,In its own name,2. Rs 10 to 100 crore,1,4+ windows
+92,ASKUSLOGISTICS,ASKUS LOGISTICS PRIVATE LIMITED,3,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,18,4+ windows
+93,HESINFRA,HES INFRA PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,12,2-3 windows
+94,L7HITECH,L7 HITECH PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,20,1 window
+95,SIDDHITRADING,SIDDHI TRADING,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,20,1 window
+96,WPIL,WPIL LIMITED,1,Yes,WPIL Limited,WPIL,Industrials,In its own name,2. Rs 10 to 100 crore,18,2-3 windows
+97,KRAHEJACORP,K RAHEJA CORP PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,1,2-3 windows
+98,BAJAJFINANCE,BAJAJ FINANCE LTD,1,Yes,Bajaj Finance Limited,BAJFINANCE,Financial Services,In its own name,2. Rs 10 to 100 crore,1,1 window
+99,BALUIRONANDSTEELCOMPANY,BALU IRON AND STEEL COMPANY,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,4+ windows
+100,BKCPROPERTIES,BKC PROPERTIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,11,2-3 windows
+101,CHANDERCOMMERCIALS,CHANDER COMMERCIALS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,1 window
+102,FINOLEXCABLES,FINOLEX CABLES LTD,1,Yes,Finolex Cables Limited,FINCABLES,Industrials,In its own name,2. Rs 10 to 100 crore,1,1 window
+103,HEROMOTOCORP,HERO MOTOCORP LIMITED,1,Yes,Hero MotoCorp Limited,HEROMOTOCO,Consumer Discretionary,In its own name,2. Rs 10 to 100 crore,14,1 window
+104,HHIRONANDSTEEL,HH IRON AND STEEL PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,2-3 windows
+105,INTASPHARMACEUTICALS,INTAS PHARMACEUTICALS LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,14,1 window
+106,INTERGLOBEREALESTATEVENTURES,INTERGLOBE REAL ESTATE VENTURES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+107,JKCEMENT,J.K.CEMENT LTD.,3,Yes,JK Cement Limited,JKCEMENT,Commodities,In its own name,2. Rs 10 to 100 crore,9,4+ windows
+108,KOYAANDCOMPANYCONSTRUCTION,KOYA AND COMPANY CONSTRUCTION LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,12,1 window
+109,LUCINALANDDEVELOPMENT,LUCINA LAND DEVELOPMENT LIMITED,1,Yes,Embassy Developments Limited,EMBDL,Consumer Discretionary,Through a subsidiary,2. Rs 10 to 100 crore,2,1 window
+110,MARUTISUZUKIINDIA,MARUTI SUZUKI INDIA LTD,1,Yes,Maruti Suzuki India Limited,MARUTI,Consumer Discretionary,In its own name,2. Rs 10 to 100 crore,15,1 window
+111,PRLDEVELOPERS,PRL DEVELOPERS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,1,1 window
+112,RAHULBHATIA,RAHUL BHATIA,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,1 window
+113,RAJAPUSHPAPROPERTIES,RAJAPUSHPA PROPERTIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,12,1 window
+114,TELLAPURTECHNOCITYPRIVATELIMI,TELLAPUR TECHNOCITY PRIVATE LIMI,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,19,1 window
+115,WONDERCEMENT,WONDER CEMENT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+116,MYTRAHENERGYINDIA,MYTRAH ENERGY INDIA PRIVATE LIMITED,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,2-3 windows
+117,DINESHCHANDRARAGRAWALINFRACON,DINESHCHANDRA R AGRAWAL INFRACON PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,18,2-3 windows
+118,BAJAJAUTO,BAJAJ AUTO LTD,1,Yes,Bajaj Auto Limited,BAJAJ-AUTO,Consumer Discretionary,In its own name,2. Rs 10 to 100 crore,1,2-3 windows
+119,LUPIN,LUPIN LIMITED,1,Yes,Lupin Limited,LUPIN,Healthcare,In its own name,2. Rs 10 to 100 crore,17,1 window
+120,RAYCONSTRUCTIONS,RAY CONSTRUCTIONS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,2-3 windows
+121,HINDYSLAB,HINDYS LAB PRIVATE LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,13,2-3 windows
+122,DHEERAJMEDICALS,DHEERAJ MEDICALS,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,12,2-3 windows
+123,OSTROJAISALMER,OSTRO JAISALMER PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+124,OSTROMADHYAWIND,OSTRO MADHYA WIND PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+125,SDCORPORATION,S D CORPORATION PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,1,2-3 windows
+126,ISHANTECHNICALPLANTSERVICES,ISHAN TECHNICAL PLANT SERVICES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+127,KITEXGARMENTS,KITEX GARMENTS LIMITED,1,Yes,Kitex Garments Limited,KITEX,Consumer Discretionary,In its own name,2. Rs 10 to 100 crore,19,2-3 windows
+128,MICROLABS,MICRO LABS LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,14,2-3 windows
+129,MOHANSTEELCORPORATION,MOHAN STEEL CORPORATION,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,2-3 windows
+130,NIRMA,NIRMA LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,14,2-3 windows
+131,SRICHAITANYASTUDENTSFACILITYMANAGEMENT,SRICHAITANYA STUDENTS FACILITY MANAGEMENT PVT LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,12,2-3 windows
+132,TVSMOBILITY,TVS MOBILITY PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,20,1 window
+133,AKSENTTTECHSERVICESLIMITEDUNITYTELECOMINFRASTRUCTURE,AKSENTT TECH SERVICES LIMITED (UNITY TEL ECOM INFRASTRUCTURE),1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,18,1 window
+134,ALKEMLABORATORIES,ALKEM LABORATORIES LIMITED,1,Yes,Alkem Laboratories Limited,ALKEM,Healthcare,In its own name,2. Rs 10 to 100 crore,15,1 window
+135,AQUASPACEDEVELOPERSPRIVATELIMIT,AQUA SPACE DEVELOPERS PRIVATE LIMIT,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,19,1 window
+136,DLFGARDENCITYINDORE,DLF GARDEN CITY INDORE PVT LTD,1,Yes,DLF Limited,DLF,Consumer Discretionary,Through a subsidiary,2. Rs 10 to 100 crore,15,1 window
+137,EUGIAPHARMASPECIALITIES,EUGIA PHARMA SPECIALITIES LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+138,GOODLUCKINDIA,GOODLUCK INDIA LIMITED,2,Yes,Goodluck India Limited,GOODLUCK,Industrials,In its own name,2. Rs 10 to 100 crore,8,4+ windows
+139,INFOTELBUSINESSSOLUTIONSLIMITEDBR,INFOTELBUSINESSSOLUTIONSLTDBR,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+140,MISRILALLMINES,MISRILALL MINES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,1 window
+141,SELMARLAB,SELMAR LAB PRIVATE LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,13,2-3 windows
+142,TERACONBUILDTECHLLP,TERACON BUILDTECH LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+143,ABHINANDANSTOCKBROKING,ABHINANDANSTOCKBROKINGPVTLTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,4+ windows
+144,SHRIJAGANNATHSTEELSANDPOWER,SHRI JAGANNATH STEELS & POWER LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,2-3 windows
+145,INDERTHAKURDASJAISINGHANI,INDER THAKURDAS JAISINGHANI,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,18,2-3 windows
+146,JKLAKSHMICEMENT,JK LAKSHMI CEMENT LIMITED,1,Yes,JK Lakshmi Cement Limited,JKLAKSHMI,No sector label,In its own name,2. Rs 10 to 100 crore,8,4+ windows
+147,KJSAHLUWALIA,M/SKJS AHLUWALIA,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,1,2-3 windows
+148,IPCALABORATORIES,IPCA LABORATORIES LIMITED,1,Yes,IPCA Laboratories Limited,IPCALAB,Healthcare,In its own name,2. Rs 10 to 100 crore,15,2-3 windows
+149,RAJESHMANNALALAGRAWAL,RAJESH MANNALAL AGRAWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,11,4+ windows
+150,SANDHYACONSTRUCTIONSANDESTATES,SANDHYA CONSTRUCTIONS & ESTATES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,10,1 window
+151,WELSPUNENTERPRISES,WELSPUN ENTERPRISES LTD,1,Yes,Welspun Enterprises Limited,WELENT,Industrials,In its own name,2. Rs 10 to 100 crore,1,2-3 windows
+152,HIMALAYANENDEAVOUR,HIMALAYAN ENDEAVOUR PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,7,4+ windows
+153,HAZELOLAB,HAZELO LAB PRIVATE LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,13,2-3 windows
+154,MKKMETALSECTIONS,MKK METAL SECTIONS P LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,4+ windows
+155,BHARTIINFRATEL,BHARTI INFRATEL LIMITED,1,Yes,Indus Towers Limited,INDUSTOWER,Telecommunication,In its own name,2. Rs 10 to 100 crore,1,1 window
+156,GUJARATFLUOROCHEMICALS,GUJARAT FLUORO CHEMICALS LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,1,2-3 windows
+157,MOHITMINERALS,MOHIT MINERALS LIMITED,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,14,2-3 windows
+158,SATECENVIRENGINEERINGI,SATEC ENVIR ENGINEERING (I) PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,18,2-3 windows
+159,TALENTOTECHNICALPLANTSERVICES,TALENTO TECHNICAL PLANT SERVICES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+160,BESSEGGENINFOTECHLLP,BESSEGGENINFOTECHLLP,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,4+ windows
+161,HERALDBEVERAGES,HERALD BEVERAGES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,18,4+ windows
+162,BENGALCOKECOMPANY,BENGAL COKE COMPANY LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,11,1 window
+163,INTERGLOBEAIRTRANSPORT,INTERGLOBE AIR TRANSPORT LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+164,KECINTERNATIONAL,KEC INTERNATIONAL LIMITED,1,Yes,KEC International Limited,KEC,Industrials,In its own name,2. Rs 10 to 100 crore,2,1 window
+165,REALTECHNICALSOLUTIONS,REAL TECHNICAL SOLUTIONS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+166,SENGUPTAANDSENGUPTA,SENGUPTA AND SENGUPTA PRIVATE LIMIT,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,7,4+ windows
+167,COMFORTTRIMS,COMFORT TRIMS PRIVATE LIMITED DIVIS,2,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,2-3 windows
+168,JAIBHARATTECHNICALSERVICES,JAI BHARAT TECHNICAL SERVICES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+169,JWILINFRALIMITEDFORMJITFWATER,JWIL INFRA LTD. (FORM. JITF WATER,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,18,1 window
+170,ALEMBICPHARMACEUTICALSLINCLRTGS,ALEMBICPHARMACEUTICALSLINCLRTGS,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,15,2-3 windows
+171,MONALISABOTTLINGINDUSTRIES,MONALISA BOTTLING INDUSTRIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,7,4+ windows
+172,ABNLINVESTMENT,ABNLINVESTMENTLIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,16,1 window
+173,ACEURBANDEVELOPERS,ACE URBAN DEVELOPERS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+174,APLHEALTHCARE,APL HEALTHCARE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+175,ATHENAINFRASTRUCTURE,ATHENA INFRASTRUCTURE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+176,BAJAJHOLDINGSANDINVESTMENT,BAJAJ HOLDINGS & INVESTMENT LIMITED,1,Yes,Bajaj Holdings & Investment Limited,BAJAJHLDNG,Financial Services,In its own name,2. Rs 10 to 100 crore,1,1 window
+177,BESTAGROLIFE,BEST AGROLIFE LIMITED,1,Yes,Best Agrolife Limited,BESTAGRO,Commodities,In its own name,2. Rs 10 to 100 crore,15,1 window
+178,BHARATBIOTECHINTERNATIONAL,BHARAT BIOTECH INTERNATIONAL LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,22,1 window
+179,BIOXGREENTECHNOLOGYPRIVATELIMITE,BIOXGREEN TECHNOLOGY PRIVATE LIMITE,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,17,1 window
+180,BRIGHTSTARINVESTMENTS,BRIGHT STAR INVESTMENTS PVT.LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+181,CHANDRAJYOTIESTATEDEVELOPERS,CHANDRAJYOTI ESTATE DEVELOPERS PVT.,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,1 window
+182,CYIENT,CYIENT LIMITED,1,Yes,Cyient Limited,CYIENT,Information Technology,In its own name,2. Rs 10 to 100 crore,21,1 window
+183,DCMSHRIRAM,DCM SHRIRAM LIMITED,2,Yes,DCM Shriram Limited,DCMSHRIRAM,No sector label,In its own name,2. Rs 10 to 100 crore,16,2-3 windows
+184,ENAMHOLDINGS,ENAM HOLDINGS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+185,ENVIROCONTROLPRIVATELIMITEDFORM,ENVIRO CONTROL PRIVATE LIMITED FORM,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,22,1 window
+186,GVPRENGINEERS,GVPR ENGINEERS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,20,2-3 windows
+187,HARMESHRAHULJOSHI,HARMESH RAHUL JOSHI,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,11,2-3 windows
+188,INFOTELTECHNOLOGIESPRIVATELIMITE,INFOTELTECHNOLOGIESPRIVATELIMITE,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+189,JINDALHOUSE,JINDAL HOUSE,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,8,2-3 windows
+190,KNRCONSTRUCTIONS,KNR CONSTRUCTIONS LTD,1,Yes,KNR Constructions Limited,KNRCON,Industrials,In its own name,2. Rs 10 to 100 crore,19,1 window
+191,MSNLABORATORIES,MSN LABORATORIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+192,NARACONSTRUCTIONS,NARA CONSTRUCTIONS,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,18,1 window
+193,NUVOCOVISTASCORPORATION,NUVOCO VISTAS CORPORATION LTD,2,Yes,Nuvoco Vistas Corporation Limited,NUVOCO,Commodities,In its own name,2. Rs 10 to 100 crore,13,2-3 windows
+194,ORISSAMETALIKS,ORISSA METALIKS PVT LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,10,1 window
+195,PEGASUSPROPERTIES,PEGASUS PROPERTIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,1,1 window
+196,PIRAMALCAPITALANDHOUSINGFINANCE,PIRAMAL CAPITAL AND HOUSING FINANCE LTD,1,Yes,Piramal Finance Limited,PIRAMALFIN,Financial Services,In its own name,2. Rs 10 to 100 crore,1,1 window
+197,PPRMSANDLLP,PPR M SAND LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,12,1 window
+198,PRESTIGEGARDENESTATESPRIVATELIM,PRESTIGE GARDEN ESTATES PRIVATE LIM,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,18,2-3 windows
+199,PRESTIGEPROJECTS,PRESTIGE PROJECTS PVT LTD,1,Yes,Prestige Estates Projects Limited,PRESTIGE,Consumer Discretionary,Through a subsidiary,2. Rs 10 to 100 crore,18,2-3 windows
+200,RAHULJAGANNATHJOSHI,RAHUL JAGANNATH JOSHI,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,11,2-3 windows
+201,RAJUKUMARSHARMA,RAJU KUMAR SHARMA,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,5,1 window
+202,SANDEEPAUTOLINES,SANDEEP AUTO LINES,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,18,4+ windows
+203,SAURABHGUPTA,SAURABH GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,1,1 window
+204,SELENECONSTRUCTIONS,SELENE CONSTRUCTIONS LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+205,SHRISHAMLAJISALES,SHRI SHAMLAJI SALES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,19,1 window
+206,SNEHAKINETICPOWERPROJECTS,SNEHA KINETIC POWER PROJECTS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,21,1 window
+207,SSEARTHMOVERSANDLOGISTICS,S.S.EARTHMOVERS AND LOGISTICS,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+208,SUPERCYBERTECHPARKPRIVATELIMITE,SUPER CYBERTECH PARK PRIVATE LIMITE,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,19,1 window
+209,SYLVANUSPROPERTIES,SYLVANUS PROPERTIES LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,2,1 window
+210,TVSMOTORCOMPANY,TVS MOTOR COMPANY LIMITED,1,Yes,TVS Motor Company Limited,TVSMOTOR,Consumer Discretionary,In its own name,2. Rs 10 to 100 crore,22,1 window
+211,UPL,UPL LIMITED,1,Yes,UPL Limited,UPL,Commodities,In its own name,2. Rs 10 to 100 crore,4,1 window
+212,USVPRIVATELIMITEDFORMERLYUSV,USV PRIVATE LTD ( FORMERLY USV LTD),1,No,Not a listed company,,Not a listed company,Not a listed company,2. Rs 10 to 100 crore,15,1 window
+213,WELSPUNINDIA,WELSPUN INDIA LIMITED,1,Yes,Welspun Living Limited,WELSPUNLIV,Consumer Discretionary,In its own name,2. Rs 10 to 100 crore,15,1 window
+214,GLENMARKPHARMACEUTICALS,GLENMARK PHARMACEUTICALS LTD,1,Yes,Glenmark Pharmaceuticals Limited,GLENMARK,Healthcare,In its own name,3. Rs 1 to 10 crore,15,1 window
+215,RAMESHAGARWALCSBOTTLINGPL,M/S. RAMESH AGARWAL C S BOTTLING PL,3,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,7,4+ windows
+216,ARVIND,ARVIND LIMITED,1,Yes,Arvind Limited,ARVIND,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,15,1 window
+217,HARDESHORES,HARDESH ORES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,2-3 windows
+218,INDUSTRIALTECHNOMANPOWERSUPPLYANDSERVICES,INDUSTRIAL TECHNO MAN POWER SUPPLY AND SERVICES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+219,KITEXCHILDRENSWEAR,KITEX CHILDRENSWEAR LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,2-3 windows
+220,MICHIGANENGINEERS,MICHIGAN ENGINEERS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,4+ windows
+221,OMMETALSDEVELOPERS,OM METALS DEVELOPERS (P) LTD.,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,2-3 windows
+222,PROCUREADVISORYSERVICES,PROCURE ADVISORY SERVICES PRIVATE LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+223,RANJITBUILDCON,RANJIT BUILDCON LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,17,2-3 windows
+224,VACMETINDIA,VACMETINDIALIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+225,RIPLEYANDCOSTEVDORINGANDHANDLING,RIPLEY & CO STEVDORING & HANDLING PVT LT D,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,9,4+ windows
+226,YOGABUILDERS,YOGA BUILDERS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,2-3 windows
+227,SRIKUMARASWAMYMINERALEXPORTSPR,SRI KUMARASWAMY MINERAL EXPORTS PR,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+228,ANITAHEMANTSHAH,ANITA HEMANT SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+229,AQSQUAREREALTORS,AQ SQUARE REALTORS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,13,1 window
+230,GREENKOENERGYPROJECTS,GREENKO ENERGY PROJECTS PRIVATE LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,13,1 window
+231,ORRISAMETALIKS,ORRISA METALIKS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+232,SKPMERCHANTSLLP,SKP MERCHANTS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,3,4+ windows
+233,SUNOILNATURALGASDIVSUNPETROP,SUN OILNATURAL GAS DIV SUN PETRO P.,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,15,1 window
+234,THRIVENIEARTHMOVERS,THRIVENI EARTHMOVERS PVT LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,2-3 windows
+235,UNIPROTECHNOINFRASTRUCTURE,UNIPRO TECHNO INFRASTRUCTURE PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,2-3 windows
+236,THEPUNJABBUSINESSSUPPLYCOMPANY,THE PUNJAB BUSINESS SUPPLY COMPANY,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+237,AJAYMETALLOYS,AJAY METALLOYS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,2-3 windows
+238,CASTLELIQUORS,CASTLE LIQUORS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,4+ windows
+239,DASAMILAB,DASAMI LAB PRIVATE LIMITED (FORMERLY HEL IUS LAB PVT LTD),2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,13,2-3 windows
+240,DERIVETRADINGANDRESORTS,DERIVE TRADING AND RESORTS PRIVATE LIMIT,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,2-3 windows
+241,SHREECEMENT,SHREE CEMENT LTD,2,Yes,SHREE CEMENT LIMITED,SHREECEM,Commodities,In its own name,3. Rs 1 to 10 crore,2,2-3 windows
+242,LAXMIINDUSTRIALBOTTLINGPLANT,LAXMI INDUSTRIAL BOTTLING PLANT,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,7,4+ windows
+243,WARORACHANDRAPURBALLARPURTOLLROA,WARORA CHANDRAPUR BALLARPUR TOLLROA,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+244,ASISHFINANCE,ASISH FINANCE PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+245,CAPACITEINFRAPROJECTS,CAPACITE INFRAPROJECTS LTD,1,Yes,Capacit'e Infraprojects Limited,CAPACITE,No sector label,In its own name,3. Rs 1 to 10 crore,18,1 window
+246,SCAFFOLDPROPERTIES,SCAFFOLD PROPERTIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+247,SKEIRONRENEWABLEENERGYAMIDYALA,SKEIRON RENEWABLE ENERGY AMIDYALA PRIVATE LIMITED,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,2-3 windows
+248,SOMASILASOLARPOWER,SOMASILA SOLAR POWER LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,15,2-3 windows
+249,TIVOLIPARKAPARTMENTS,TIVOLI PARK APARTMENTS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,9,1 window
+250,ITC,ITC LIMITED,1,Yes,ITC Limited,ITC,Fast Moving Consumer Goods,In its own name,3. Rs 1 to 10 crore,2,1 window
+251,CAMELIAGRIHANIRMAN,CAMELIA GRIHA NIRMAN PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,2-3 windows
+252,FORCEMOTORS,FORCE MOTORS LTD,1,Yes,FORCE MOTORS LTD,FORCEMOT,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,2,2-3 windows
+253,MADHYAPRADESHWASTEMANAGEMENT,MADHYA PRADESH WASTE MANAGEMENT PRI,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,2-3 windows
+254,NANDIENTERPRISES,NANDI ENTERPRISES,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+255,BALUCEMENTCORPORATION,BALU CEMENT CORPORATION,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,2-3 windows
+256,BENGALVIPANAPAN,BENGAL VIPANAPAN PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+257,CEAT,CEAT LTD,1,Yes,CEAT Limited,CEATLTD,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,2,1 window
+258,EVEYTRANS,EVEY TRANS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+259,GANDHARCOALSANDMINES,GANDHAR COALS AND MINES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,2-3 windows
+260,GKENERGYMARKETERS,GK ENERGY MARKETERS PRIVATE LIMITED,1,Yes,GK Energy Limited,GKENERGY,No sector label,In its own name,3. Rs 1 to 10 crore,22,1 window
+261,IDEALROADBUILDERS,IDEAL ROAD BUILDERS PVT.LTD.,1,Yes,IRB Infrastructure Developers Limited,IRB,Industrials,Through a subsidiary,3. Rs 1 to 10 crore,20,1 window
+262,INDERDEEPCONSTRUCTIONCO,INDERDEEP CONSTRUCTION CO,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+263,KIRANMAZUMDARSHAW,KIRAN MAZUMDAR SHAW,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+264,MAHALAXMIVIDYUT,MAHALAXMI VIDYUT PVT.LTD.,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,4,1 window
+265,PATELENGINEERING,PATEL ENGINEERING LTD.,1,Yes,Patel Engineering Limited,PATELENG,No sector label,In its own name,3. Rs 1 to 10 crore,16,2-3 windows
+266,ROSHNIDEALMARK,ROSHNI DEALMARK PRIVATE LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+267,VIJAYKUMARMISHRACONSTRUCTION,VIJAYKUMARMISHRACONSTRUCTIONPVT,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+268,TANUSHREELOGISTICS,TANUSHREE LOGISTICS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,5,2-3 windows
+269,THESANDURMANGANESEANDAMP;AMP;IRONORESLI,THE SANDUR MANGANESE &AMP;AMP; IRON ORES LI,1,Yes,Sandur Manganese & Iron Ores Limited,SANDUMA,Commodities,In its own name,3. Rs 1 to 10 crore,20,1 window
+270,MANVARSAVABHAI,MANVAR SAVABHAI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+271,CYGNUSPOWERINFRASERVICES,CYGNUS POWER INFRA SERVICES PRIVATE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+272,VEERABHADRAPPASANGAPPAANDCO,VEERABHADRAPPA SANGAPPA AND CO,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+273,RITESHPROJECTS,RITESH PROJECTS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,9,2-3 windows
+274,CAPSTANTRADINGLLP,CAPSTAN TRADING LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+275,PALMSHELTERESTATEDEVELOPMENTLLP,PALM SHELTER ESTATE DEVELOPMENT LLP,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+276,STOCKPATHADVISORSLLP,STOCKPATHADVISORSLLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+277,ACHINTYASOLARPOWER,ACHINTYA SOLAR POWER PRIVATE LIMITED,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,2-3 windows
+278,AISHWARYABUSINESSCORPORATION,"AISHWARYA BUSINESS CORPORATION PVT, LTD",1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+279,AKSHATGREENTECH,AKSHAT GREENTECH PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+280,ARIZONAGLOBALSERVICESPRIVATELIMITEDBR,ARIZONAGLOBALSERVICESPVTLTDBR,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,15,1 window
+281,ASHOKAMUDHOLNIPANIROADS,ASHOKA MUDHOL NIPANI ROADS LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+282,ASIANTRADINGCORPORATION,ASIAN TRADING CORPORATION LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+283,AUGMONTENTERPRISES,AUGMONT ENTERPRISES PRIVATE LIMITED,1,Yes,Augmont Enterprises Limited,AUGMONT,No sector label,In its own name,3. Rs 1 to 10 crore,18,1 window
+284,AXISCLINICALS,AXIS CLINICALS LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+285,BAINGLOBALRESOURCESLLP,BAIN GLOBAL RESOURCES LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+286,BIOLOGICALE,BIOLOGICAL E LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+287,BIOVET,BIOVET PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+288,BLUEBERRYTRADINGCOMPANYPRIVATEL,BLUEBERRY TRADING COMPANY PRIVATE L,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+289,BRICKSINFRATECHLLP,BRICKS INFRATECH LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+290,CASAMARIAPROPERTIESLLP,CASA MARIA PROPERTIES LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+291,CHIRONBEHRINGVACCINES,CHIRON BEHRING VACCINES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+292,CRASSOCIATES,C R ASSOCIATES,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+293,DERIVEINVESTMENTS,DERIVE INVESTMENTS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+294,DSENGINEERINGWORKSHOPLLP,D S ENGINEERING WORKSHOP LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+295,DSENGINEERINGWORKSLLP,D S ENGINEERING WORKS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+296,EVERSHINEINTERIORSCHENNAI,EVERSHINE INTERIORS CHENNAI PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,16,1 window
+297,FAMYENERGY,FAMY ENERGY PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+298,FASTWAYTRANSMISSIONS,FASTWAY TRANSMISSIONS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+299,FERTILELANDFOODS,FERTILELAND FOODS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+300,FUTURISTICHANDLINGSERVICES,FUTURISTIC HANDLING SERVICES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+301,GAJAENGINEERING,GAJA ENGINEERING PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+302,GENEXTHARDWAREPARKS,GENEXT HARDWARE PARKS PVT. LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,4,1 window
+303,GENUSPOWER,GENUS POWER,1,Yes,Genus Power Infrastructures Limited,GENUSPOWER,Industrials,In its own name,3. Rs 1 to 10 crore,8,1 window
+304,GREENKOANANTAPURWINDPOWER,GREENKO ANANTAPUR WIND POWER PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,2-3 windows
+305,GREENKOMP01IREP,GREENKO MP01 IREP PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+306,GREENKORAYALAWINDPOWER,GREENKO RAYALA WIND POWER PVT LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,2-3 windows
+307,GRINFRAPROJECTSL,G R INFRAPROJECTS L,1,Yes,G R Infraprojects Limited,GRINFRA,No sector label,In its own name,3. Rs 1 to 10 crore,6,1 window
+308,HEENASTEELLLP,HEENA STEEL LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,2-3 windows
+309,HETEROBIOPHARMA,HETERO BIOPHARMA LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+310,HINDUSTANTEXTILES,HINDUSTAN TEXTILES,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+311,ILABSHYDTECHNOLOGYCENTRE,ILABS HYD TECHNOLOGY CENTRE PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+312,INDRANIPATNAIK,INDRANI PATNAIK,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+313,INDURUSUDHAKARAREDDY,INDURU SUDHAKARA REDDY,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+314,INFOTELACCESSENTERPRISESPL00108,INFOTELACCESSENTERPRISESPL00108,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+315,INTERGLOBEAVIATION,INTERGLOBE AVIATION LIMITED,1,Yes,InterGlobe Aviation Limited,INDIGO,Services,In its own name,3. Rs 1 to 10 crore,20,1 window
+316,JMCPROJECTSINDIA,JMC PROJECTS INDIA LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+317,KAMISHKUMARTRADING,K AMISH KUMAR TRADING PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+318,KCRENTERPRISELLP,KCR ENTERPRISE LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+319,KEYSTONEREALTORS,KEYSTONE REALTORS PVT LTD,1,Yes,Keystone Realtors Limited,RUSTOMJEE,No sector label,In its own name,3. Rs 1 to 10 crore,1,1 window
+320,LAKSHMIMEDICALS,LAKSHMI MEDICALS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,2-3 windows
+321,LALITPURPOWERGENERATIONCOMPANY,LALITPUR POWER GENERATION COMPANY LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+322,MAHABIRBANKA,MAHABIR BANKA,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,4+ windows
+323,MANUVYAPAR,MANU VYAPAR (P) LTD.,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,17,2-3 windows
+324,MBPOWERMADHYAPRADESH,MB POWER (MADHYA PRADESH) LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+325,MNMEDIAVENTURESPRIVATEL108,MNMEDIAVENTURESPVTL108,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,15,1 window
+326,NARINFRA,N A R INFRA PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+327,NSLRENEWABLEPOWER,NSL RENEWABLE POWER PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+328,ORIENTALSOUTHDELHIHOTELS,ORIENTAL SOUTH DELHI HOTELS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,4,1 window
+329,PHILIPSCARBONBLACK,PHILIPS CARBON BLACK LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+330,PRESTIGEESTATESPROJECTSLIMITEDPREST,PRESTIGE ESTATES PROJECTS LTD PREST,1,Yes,Prestige Estates Projects Limited,PRESTIGE,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,18,1 window
+331,PRESTIGEHABITATVENTURES,PRESTIGE HABITAT VENTURES,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,4,1 window
+332,PRESTIGENOTTINGHILLINVESTMENTS,PRESTIGE NOTTING HILL INVESTMENTS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,4,1 window
+333,PRESTIGEPROPERTYMANAGEMENTANDSE,PRESTIGE PROPERTY MANAGEMENT AND SE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+334,PRESTIGESOUTHCITYHOLDINGS,PRESTIGE SOUTHCITY HOLDINGS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,4,1 window
+335,PURSHOTTAMLALGUPTA,PURSHOTTAM LAL GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,2-3 windows
+336,PURULIABOTTLING,PURULIA BOTTLING PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,9,4+ windows
+337,RADICOKHAITAN,RADICO KHAITAN LIMITED,1,Yes,Radico Khaitan Limited,RADICO,Fast Moving Consumer Goods,In its own name,3. Rs 1 to 10 crore,1,1 window
+338,RAJAPUSHPAASSETMANAGEMENTLLP,RAJAPUSHPA ASSET MANAGEMENT LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+339,RAUNAKGUPTA,RAUNAK GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,4+ windows
+340,RCCNUTRAFILL,RCC NUTRA FILL PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+341,RENUKAINVESTMENTSANDFINANCE,RENUKA INVESTMENTS AND FINANCE LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+342,RENUKESHWARINVESTMENTS,RENUKESHWAR INVESTMENTS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+343,SALASARSTOCKBROKINGLIMITEDPROPRIETARY,SALASAR STOCK BROKING LTD-PROPRIETARY,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,1 window
+344,SARDAENERGYANDMINERALS,SARDA ENERGY AND MINERALS LTD,1,Yes,Sarda Energy & Minerals Limited,SARDAEN,Commodities,In its own name,3. Rs 1 to 10 crore,21,1 window
+345,SHANKARANARAYANACONSTRUCTIONS,SHANKARANARAYANA CONSTRUCTIONS PVT,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+346,SHANKARRESOURCES,SHANKARRESOURCESPVTLTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+347,SPMLOMMETALSJV,SPML OM METALS JV,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,1 window
+348,STARCEMENTMEGHALAYA,STAR CEMENT MEGHALAYA LIMITED,1,Yes,Star Cement Limited,STARCEMENT,No sector label,Through a subsidiary,3. Rs 1 to 10 crore,1,1 window
+349,SUDHAKARKANCHARLA,SUDHAKAR KANCHARLA,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+350,SWAMIFUELS,SWAMI FUELS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+351,TAVINDERSINGHKOHLI,TAVINDER SINGH KOHLI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,1 window
+352,THAKURPRASADSAOANDSONSPRIVATELT,THAKUR PRASAD SAO & SONS PVT LT,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+353,TRIDENT,TRIDENT LIMITED,1,Yes,Trident Limited,TRIDENT,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,20,1 window
+354,TRIDENTCHEMPHAR,TRIDENTCHEMPHARLIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,13,1 window
+355,VASAVIAVENUESLLP,VASAVI AVENUES LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+356,VEDIKAVANIJYAPRIVATELIMITEDSELFAC,VEDIKA VANIJYA PVT LTD-SELF A/C,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+357,VIKASPARASRAMPURIA,VIKAS PARASRAMPURIA,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,4+ windows
+358,VILLAGEDENANDIPRIVATELIMITEDRERADESIG,VILLAGE DE NANDI PVT LTD RERA DESIG,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+359,VIVAHIGHWAYS,VIVA HIGHWAYS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+360,WELSPUNLIVING,WELSPUN LIVING LIMITED,1,Yes,Welspun Living Limited,WELSPUNLIV,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,21,1 window
+361,YUVANTRADINGCONSULTANCYLLP,YUVAN TRADING CONSULTANCY LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,2-3 windows
+362,ANBEECONSTRUCTIONSLLP,ANBEE CONSTRUCTIONS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+363,ARROWPROJECTS,ARROW PROJECTS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,4+ windows
+364,ASHOKAHUNGUNDTALIKOTROAD,ASHOKA HUNGUND TALIKOT ROAD LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+365,ASIANAGRIGENETICS,ASIAN AGRI GENETICS LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+366,CAPETRADINGLLP,CAPE TRADING LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+367,KONARKRAJENDRASHAH,KONARK RAJENDRA SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,2-3 windows
+368,LAURELSECURITIES,LAURELSECURITIESPVTLTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+369,LOTUSTEXPARKLIMITEDFORMERLYLOTUSINTEGRATEDTEXPARK,LOTUS TEXPARK LIMITED FORMERLY LOTUS INT EGRATED TEXPARK LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+370,OMKARREALTORSPROJECTS,OMKAR REALTORS PROJECTS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,2-3 windows
+371,RAGHUKOOLESTATEDEVELOPMENTLLP,RAGHUKOOL ESTATE DEVELOPMENT LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+372,UMCABLES,UM CABLES LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,2-3 windows
+373,VMSALGAOCARCORPORATION,V M SALGAOCAR CORPORATION PVT LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,2-3 windows
+374,PRASHANTKUMARJAISWAL,PRASHANT KUMAR JAISWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,2-3 windows
+375,ABHRAJITMITRA,ABHRAJIT MITRA,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+376,AJANTAPHARMA,AJANTA PHARMA LTD,1,Yes,Ajanta Pharma Limited,AJANTPHARM,Healthcare,In its own name,3. Rs 1 to 10 crore,14,2-3 windows
+377,AJAYGUPTA,AJAY GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,2-3 windows
+378,ARDENTSTEEL,ARDENT STEEL LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,6,1 window
+379,ARVINDINFRACONLLP,ARVINDINFRACONLLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,15,1 window
+380,ASHOKABAGEWADISAUNDATTIROAD,ASHOKA BAGEWADI SAUNDATTI ROAD LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+381,EAGLEINFRAINDIA,EAGLE INFRA INDIA LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+382,GSISPAT,G S ISPAT,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+383,HANSVAHINIAUTOINTERIOR,HANSVAHINI AUTO INTERIOR PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+384,HORIZONMEDICALSUPPLIES,HORIZON MEDICAL SUPPLIES,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+385,INFRASTRUCTURELOGISTICS,INFRASTRUCTURE LOGISTICS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+386,INOXAIRPRODUCTS,INOX AIR PRODUCTS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+387,JAIGANESHISPATANDFERROALLOYS,JAI GANESH ISPAT AND FERRO ALLOYS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+388,KEJRIWALMIINIING,KEJRIWAL MIINIING PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,5,1 window
+389,KVRBASELINERESOURCESPRIVATELIMI,KVR BASELINE RESOURCES PRIVATE LIMI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+390,MSPL,MSPL LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,2-3 windows
+391,NARBHERAMVISHRAM,NARBHERAM VISHRAM,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+392,NAVALKISHOREAGARWAL,NAVAL KISHORE AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+393,OMCREDIT,OM CREDIT PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,2-3 windows
+394,OMKARVENTURES,OMKAR VENTURES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+395,PRBSECURITIES,PRB SECURITIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+396,TANOTWINDPOWERVENTURES,TANOT WIND POWER VENTURES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+397,TAQUITOLEASEOPERATORS,TAQUITO LEASE OPERATORS PVT. LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,3,1 window
+398,THEINDIACEMENTS,THE INDIA CEMENTS LTD,1,Yes,The India Cements Limited,INDIACEM,Commodities,In its own name,3. Rs 1 to 10 crore,8,1 window
+399,TSHARKSOVERSEASEDUCATIONCONSULTA,TSHARKS OVERSEAS EDUCATION CONSULTA,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+400,VERTEXVEGADEVELOPERSLLP,VERTEX VEGA DEVELOPERS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+401,INDIAGLYCOLS,INDIA GLYCOLS LTD,1,Yes,India Glycols Limited,INDIAGLYCO,Fast Moving Consumer Goods,In its own name,3. Rs 1 to 10 crore,2,2-3 windows
+402,MSVARASINTERNATIONAL,M S VARAS INTERNATIONAL PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,4+ windows
+403,GALAXYCSBOTTLINGPLANT,GALAXY C.S. BOTTLING PLANT,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,4+ windows
+404,SRISAIBIOORGANICSOPRBYRVSUBRAHMANYAMI,SRI SAI BIO ORGANICS( OPR BY R V SUBRAHM ANYAM I),1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+405,CROCHETTRADEANDINVESTMENT,CROCHET TRADE AND INVESTMENT PVT L,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+406,JINDALPOLYFILMS,JINDAL POLY FILMS LIMITED,1,Yes,Jindal Poly Films Limited,JINDALPOLY,No sector label,In its own name,3. Rs 1 to 10 crore,2,2-3 windows
+407,KALRADIO,KAL RADIO LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+408,KAMALTRADINGCORPORATION,KAMAL TRADING CORPORATION,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,2-3 windows
+409,KDLIQUORFERTILIZERPRIVATEL,M/S. K.D. LIQUOR FERTILIZER PRIVATE L,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,9,2-3 windows
+410,PRAGATIENTERPRISES,PRAGATI ENTERPRISES,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,17,1 window
+411,RANJITTOLLROAD,RANJIT TOLL ROAD PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,17,2-3 windows
+412,SILVERTONESECURITIES,SILVERTONE SECURITIES PVT LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+413,SOUTHASIAFM,SOUTH ASIA FM LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+414,TSHARKSINFRADEVELOPERSPRIVATELI,TSHARKS INFRA DEVELOPERS PRIVATE LI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+415,SAROJITKUMARDEY,SAROJIT KUMAR DEY,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,7,4+ windows
+416,ALOKNARAYANPANDEY,ALOK NARAYAN PANDEY,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+417,AASHMANENERGY,AASHMAN ENERGY PVT LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,2-3 windows
+418,ABHIJITINTERNATIONAL,ABHIJIT INTERNATIONAL,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,2-3 windows
+419,ALLANASONSPRIVATEL,ALLANASONS PRIVATE L,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,3,2-3 windows
+420,APOLLOTYRES,APOLLO TYRES LIMITED,1,Yes,Apollo Tyres Limited,APOLLOTYRE,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,1,1 window
+421,ARAVALITECHNICALSERVICES,ARAVALI TECHNICAL SERVICES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,15,1 window
+422,ARVINDBEAUTYBRANDSRETAIL,ARVINDBEAUTYBRANDSRETAILPVTLTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,15,1 window
+423,ASHOKKUMARMODI,ASHOK KUMAR MODI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+424,AVINASHMODI,AVINASH MODI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+425,AXISWINDFARMSMPRDAMPRIVATEL,AXIS WIND FARMS (MPR DAM) PRIVATE L,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+426,CHHATTISGARHDISTILLERIES,CHHATTISGARH DISTILLERIES LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+427,DILIPRAMANLALTHACKER,DILIP RAMANLAL THACKER,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+428,DIVYESHPOWER,DIVYESH POWER PVT LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,2-3 windows
+429,DRINTERNATIONAL,D R INTERNATIONAL PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+430,DRPOLYMERS,D R POLYMERS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+431,ELENARENEWABLEENERGY,ELENA RENEWABLE ENERGY PVT LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,2-3 windows
+432,GORJASTEELPROCESSORS,GORJA STEEL PROCESSORS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+433,GRANULESINDIA,GRANULES INDIA LIMITED,1,Yes,Granules India Limited,GRANULES,Healthcare,In its own name,3. Rs 1 to 10 crore,22,1 window
+434,GREENKOBUDHILHYDROPOWER,GREENKO BUDHIL HYDRO POWER PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+435,GREENKOURAVAKONDAWINDPOWERPRIVA,GREENKO URAVAKONDA WIND POWER PRIVA,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+436,IRABLOSSOMFIELDS,IRA BLOSSOM FIELDS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+437,KRISHNASHEETPROCESSORS,KRISHNA SHEET PROCESSORS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+438,LOUISIANAINVESTMENTFINANCE,LOUISIANA INVESTMENT FINANCE PVT,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+439,MAGARPATTATOWNSHIPDEVANDCONSTC,MAGARPATTA TOWNSHIP DEV AND CONST C,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,4,1 window
+440,MARALOVERSEAS,MARAL OVERSEAS LTD.,1,Yes,Maral Overseas Limited,MARALOVER,No sector label,In its own name,3. Rs 1 to 10 crore,18,1 window
+441,MUTHOOTFINANCE,MUTHOOT FINANCE LTD,1,Yes,Muthoot Finance Limited,MUTHOOTFIN,Financial Services,In its own name,3. Rs 1 to 10 crore,1,1 window
+442,MVMSECURITIESPRIVATELIMITEDSELFAC,MVM SECURITIES PVT LTD-SELF A/C,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+443,NETINCONMARKETING,NETINCON MARKETING PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+444,PIRAMALPHARMA,PIRAMAL PHARMA LIMITED,1,Yes,Piramal Pharma Limited,PPLPHARMA,Healthcare,In its own name,3. Rs 1 to 10 crore,15,1 window
+445,PRABHAKARRAOASHAPRIYAPROPERTIES,PRABHAKAR RAO ASHA PRIYA PROPERTIES,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+446,PRAKASHBALWANTMENGANE,PRAKASH BALWANT MENGANE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+447,PRASADANDCOMPANY,PRASAD AND COMPANY PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+448,RAJDHANIDEALERS,RAJDHANI DEALERS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,16,2-3 windows
+449,RIGHTAIDCONSULTANTS,RIGHT AID CONSULTANTS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+450,RIPLEYANDCOSTEVEDORINGANDHANDLING,RIPLEY AND CO. STEVEDORING & HANDLING PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+451,RPSGVENTURES,RPSG VENTURES LIMITED,1,Yes,RPSG VENTURES LIMITED,RPSGVENT,No sector label,In its own name,3. Rs 1 to 10 crore,19,1 window
+452,RSLHAUTOSEATTRIMS,RSLH AUTO SEAT TRIMS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+453,SHAHIEXP,SHAHIEXP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+454,SHREYASRENEWABLEENERGY,SHREYAS RENEWABLE ENERGY PVT LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,2-3 windows
+455,SHYAMSTEELMANUFACTURINGLIMITEDFLYSOVAISPAT,SHYAM STEEL MANUFACTURING LTD. (FLY SOVA ISPAT LTD.),1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+456,SIGMAADVANCEDSYSTEMSPRIVATELIMI,SIGMA ADVANCED SYSTEMS PRIVATE LIMI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+457,SMRAUTOMOTIVESYSTEMSINDIA,SMR AUTOMOTIVE SYSTEMS INDIA LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+458,SOHINIDEVELOPERSLLP,SOHINI DEVELOPERS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+459,SPPLPROPERTYMANAGEMENT,SPPL PROPERTY MANAGEMENT PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+460,STPATRICKSREALTY,ST PATRICKS REALTY PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+461,SUNDISTRIBUTIONSERVICES,SUN DISTRIBUTION SERVICES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+462,SYNERGYDEALCOMPRIVATELIMITEDSELFAC,SYNERGY DEALCOM PVT LTD-SELF A/C,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+463,THRIVENISAINIKMININGPRIVATELIMI,THRIVENI SAINIK MINING PRIVATE LIMI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+464,VAMSIRAMBUILDERSLLP,VAMSIRAM BUILDERS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+465,VAMSIRAMDEVELOPERSLLP,VAMSIRAM DEVELOPERS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+466,WONDERMINERALS,WONDER MINERALS PVT LTD.,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+467,ZENSARTECHNOLOGIES,ZENSAR TECHNOLOGIES LTD,1,Yes,Zensar Technologies Limited,ZENSARTECH,Information Technology,In its own name,3. Rs 1 to 10 crore,2,1 window
+468,ZUVANENERGY,ZUVAN ENERGY PVT LTD,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,2-3 windows
+469,THESUPREMEINDUSTRIES,THE SUPREME INDUSTRIES LTD,1,Yes,Supreme Industries Limited,SUPREMEIND,Industrials,In its own name,3. Rs 1 to 10 crore,1,2-3 windows
+470,CASTAMETWORKS,CASTAMET WORKS,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,5,2-3 windows
+471,PRAKASHDISTILLERYANDCHEMICALCOP,PRAKASH DISTILLERY & CHEMICAL CO (P) LT D,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,7,4+ windows
+472,BMWINFRASTRUCTURELLP,BMW INFRASTRUCTURE LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+473,AISDISTRIBUTION,AIS DISTRIBUTION,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+474,AMARSECURITIES,AMAR SECURITIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+475,BIGCMOBILES,BIGC MOBILES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,1 window
+476,DANIKATRADERS,DANIKA TRADERS PRIVATE LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,13,1 window
+477,DESCENTBUILDWELLLLP,DESCENT BUILDWELL LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,2-3 windows
+478,JMSMINING,JMS MINING PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+479,KALPTARUINVESTMENTSPRIVATELIMITEDPROP,KALPTARU INVESTMENTS PVT.LTD. PROP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+480,KISHANFLBONDHOUSE,KISHAN F.L. BOND HOUSE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,2-3 windows
+481,KKRESOURCES,K K RESOURCES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+482,MTCISPAT,MTC ISPAT PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+483,PRUDHVICONSTRUCTIONSPRIVATELIMIT,PRUDHVI CONSTRUCTIONS PRIVATE LIMIT,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+484,RANJITPROJECTS,RANJIT PROJECTS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,17,2-3 windows
+485,RATNAMANIMETALSANDTUBES,RATNAMANI METALS AND TUBES LTD,1,Yes,Ratnamani Metals & Tubes Limited,RATNAMANI,Industrials,In its own name,3. Rs 1 to 10 crore,5,2-3 windows
+486,RRINFRATECHINDIAPRIVATELIM,R R INFRATECH INDIA PRIVATE LIM,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+487,RSBROTHERSRETAILINDIA,R.S.BROTHERS RETAIL INDIA PRIVATE LIMITE D,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,1 window
+488,SAGARCEMENTS,SAGAR CEMENTS LIMITED,1,Yes,Sagar Cements Limited,SAGCEM,No sector label,In its own name,3. Rs 1 to 10 crore,19,1 window
+489,SAROSHALIZAHMINING,SAROSH ALIZAH MINING,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+490,SILVERTOSSSECURITIES,SILVERTOSS SECURITIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+491,SPECOINFRASTRUCTURES,SPECO INFRASTRUCTURES,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+492,MARDIGRASLIQUORDIVOFMARDIGRAS,MARDI GRAS LIQUOR DIV OF MARDI GRAS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,2-3 windows
+493,TSWINDPOWERDEVELOPERS,M/S T S WIND POWER DEVELOPERS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,2-3 windows
+494,SERVEALLLANDDEVELOPERS,SERVEALL LAND DEVELOPERS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,15,1 window
+495,AARISHSOLARPOWER,AARISH SOLAR POWER PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+496,AICVMRPROJECTS,AIC VMR PROJECTS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+497,AMARAVATITEKSYSTEMSPRIVATELIMITE,AMARAVATI TEKSYSTEMS PRIVATE LIMITE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,17,1 window
+498,ANANTUDYOGLLP,ANANT UDYOG LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+499,ANIMALAWINDPOWER,ANIMALA WIND POWER PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+500,ASHOKPATNI,ASHOK PATNI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+501,ASSOCIATEDALCOHOLSBREWERIESLIMI,ASSOCIATED ALCOHOLS BREWERIES LIMI,1,Yes,Associated Alcohols & Breweries Ltd.,ASALCBR,No sector label,In its own name,3. Rs 1 to 10 crore,20,1 window
+502,BALRAMPURCHINIMILLS,BALRAMPUR CHINI MILLS LTD,1,Yes,Balrampur Chini Mills Limited,BALRAMCHIN,Fast Moving Consumer Goods,In its own name,3. Rs 1 to 10 crore,11,1 window
+503,BIRDWORLDWIDEFLIGHTSERVICESINDI,BIRD WORLDWIDE FLIGHT SERVICES INDI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,15,1 window
+504,BIRLAESTATES,BIRLAESTATESPRIVATELIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+505,BLUESTONECOMMODITIESLLP,BLUESTONE COMMODITIES LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+506,DALMIABHARATSUGARANDINDUSTRIES,DALMIA BHARAT SUGAR AND INDUSTRIES LTD,1,Yes,Dalmia Bharat Sugar and Industries Limited,DALMIASUG,No sector label,In its own name,3. Rs 1 to 10 crore,11,1 window
+507,DEVARAHIPPARIGIWINDPOWER,DEVARAHIPPARIGI WIND POWER PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+508,ECLFINANCE,ECL FINANCE LTD,1,Yes,Edelweiss Financial Services Limited,EDELWEISS,Financial Services,Through a subsidiary,3. Rs 1 to 10 crore,2,1 window
+509,EFICENSSOFTWARESERVICES,EFICENS SOFTWARE SERVICES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,17,1 window
+510,ELITEDEVELOPERS,ELITE DEVELOPERS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+511,FRIGORIFICOALLANAP,FRIGORIFICO ALLANA P,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,3,1 window
+512,GOLDSTONECEMENTS,GOLDSTONE CEMENTS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+513,GREATEASTERNSTORES,GREAT EASTERN STORES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,13,1 window
+514,GREENKOSUMEZHYDROENERGIES,GREENKO SUMEZ HYDRO ENERGIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+515,GUWAHATICARBON,GUWAHATI CARBON LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+516,KANWARLALPATNI,KANWAR LAL PATNI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+517,KHANDKEWINDENERGY,KHANDKE WIND ENERGY PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+518,KIRITIVENTURES,KIRITI VENTURES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+519,LIFELINEMARKETING,LIFELINE MARKETING PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,1 window
+520,LULUINDIASHOPPINGMALLPRIVATELI,LULU INDIA SHOPPING MALL PRIVATE LI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+521,LUMAXINDUSTRIES,LUMAX INDUSTRIES LIMITED,1,Yes,Lumax Industries Limited,LUMAXIND,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,2,1 window
+522,MAITHRILABORATORIES,MAITHRI LABORATORIES (PVT) LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+523,MRKONARKRAJENDRASHAH,MR KONARK RAJENDRA SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,17,1 window
+524,MSNORGANICS,MSN ORGANICS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+525,NANDEDCITYDEVELOPMENTANDCONSTRU,NANDED CITY DEVELOPMENT AND CONSTRU,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,4,1 window
+526,NIMBHABIOTECH,NIMBHA BIOTECH PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+527,NIRMALKUMARBATHWAL,NIRMAL KUMAR BATHWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+528,NVNRPOWERINFRA,NVNR POWER INFRA PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+529,PRABHATHOMES,PRABHAT HOMES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+530,PRATYASHRENEWABLE,PRATYASH RENEWABLE PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+531,PUJACOAL,PUJA COAL PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+532,PVR,PVR LTD,1,Yes,PVR INOX Limited,PVRINOX,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,2,1 window
+533,QUALITYMAINTENANCEVENTURE,QUALITY MAINTENANCE VENTURE LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,2-3 windows
+534,RAJESHMAGRAWAL,RAJESH M AGRAWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,9,1 window
+535,RAMGADMINERALSANDMINING,RAMGAD MINERALS AND MINING LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+536,RISHABHPATNI,RISHABH PATNI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+537,RNCONSTRUCTIONS,R N CONSTRUCTIONS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+538,RTRENEWABLEENERGY,RT RENEWABLE ENERGY PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+539,SANOLAWINDPROJECT,SANOLA WIND PROJECT PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+540,SAROJARENEWABLES,SAROJA RENEWABLES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+541,SEIBASKARAPOWER,SEI BASKARA POWER PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+542,SEIDIAMOND,SEI DIAMOND PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+543,SEIENERSTARRENEWABLEENRGY,SEI ENERSTAR RENEWABLE ENRGY PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+544,SEIMIHIRENERGY,SEI MIHIR ENERGY PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+545,SEIVENUS,SEI VENUS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+546,SLRVHOMESLLP,SLRV HOMES LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+547,SMRITIAGRAWAL,SMRITI AGRAWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,2-3 windows
+548,SNSCLOTHING,SNS CLOTHING PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+549,SRIKRISHNAINFRAASTRUCTURES,SRI KRISHNA INFRAASTRUCTURES,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+550,SUNBORNEENERGYANDHRA,SUNBORNE ENERGY ANDHRA PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+551,SURESHPATNI,SURESH PATNI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+552,SWETAESTATES,SWETA ESTATES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+553,TEKREANTINDIA,TEKREANT INDIA PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,17,1 window
+554,THEANGUSCOMPANY,THE ANGUS COMPANY LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+555,THEANUPENGINEERING,THE ANUP ENGINEERING,1,Yes,The Anup Engineering Limited,ANUP,No sector label,In its own name,3. Rs 1 to 10 crore,15,1 window
+556,TRIDENTLIMITED{FORMERLYABHISHEKINDUSTRIESLIMITED},TRIDENT LIMITED {FORMERLY ABHISHEK INDUS TRIES LIMITED},1,Yes,Trident Limited,TRIDENT,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,20,1 window
+557,VARSITYEDUCATIONMANAGEMENT,VARSITY EDUCATION MANAGEMENT PVT LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+558,VIHAANAUTOVENTURES,VIHAAN AUTO VENTURES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+559,VIKASPATNI,VIKAS PATNI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+560,VINEETPATNI,VINEET PATNI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+561,VISHVARUPASOLARPOWER,VISHVARUPA SOLAR POWER PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+562,VISIONSECURITYSERVICESPROPMAJORDEVENDRANATHDAS,"M/S VISION SECURITY SERVICES, PROP-MAJOR DEVENDRA NATH DAS",1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+563,VIVEKPATNI,VIVEK PATNI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+564,WONDERMARMOSTONES,WONDER MARMOSTONES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+565,MOUNTEVERESTBREWERIES,MOUNT EVEREST BREWERIES LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+566,RAKESHPRAVINCHANDRASHAH,RAKESH PRAVINCHANDRA SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,17,2-3 windows
+567,MEGAEQUITAS,MEGA EQUITAS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+568,ADITYAKUMARGARG,ADITYA KUMAR GARG,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,2-3 windows
+569,REENAGARG,REENA GARG,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,2-3 windows
+570,VEDANTAELECTRICALS,VEDANTA ELECTRICALS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,15,1 window
+571,AUSTINPLYWOODPRIVATELIMITEDFORMERLYBSPROGRESSIVE,AUSTIN PLYWOOD PRIVATE LIMITED FORMERLY B S PROGRESSIVE PVT,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,2-3 windows
+572,NORTHEASTINFRANETWORK,NORTH EAST INFRA NET WORK,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+573,MSPEARLGLOBALINDUSTRIESLIMITEDFORM,MS PEARL GLOBAL INDUSTRIES LTD FORM,1,Yes,Pearl Global Industries Limited,PGIL,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,1,1 window
+574,AMBUJAREALTYEVENTSMANAGMENT,AMBUJA REALTY EVENTS MANAGMENT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,2-3 windows
+575,BSCPLINFRASTRUCTURE,BSCPL INFRASTRUCTURE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+576,CHOWGLEANDCOMPANY,CHOWGLE AND COMPANY PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+577,GANNONDUNKERLEYANDCO,GANNON DUNKERLEY AND CO LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+578,INTERNATIONALTRADINGCORPORATION,INTERNATIONAL TRADING CORPORATION,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+579,NANGALIAASSOCIATES,NANGALIA ASSOCIATES,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,2-3 windows
+580,NVSUBBARAO,NVSUBBA RAO,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+581,SHADOWFAXTRADERS,SHADOWFAX TRADERS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+582,SHREECHANDSARAOGI,SHREE CHAND SARAOGI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,17,2-3 windows
+583,SIAIRSPRINGS,SI AIR SPRINGS PRIVATE LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+584,SPECOINFRASTRUCTURE,SPECO INFRASTRUCTURE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+585,SUNILENGINEERINGANDSYSTEMS,SUNIL ENGINEERING AND SYSTEMS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+586,TARLARAJENDRASHAH,TARLA RAJENDRA SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+587,VMSALGAOCARBROTHER,V M SALGAOCAR BROTHER PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+588,SRIVAYINDUSTRIES,SRIVAY INDUSTRIES LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+589,AVONCYCLES,AVON CYCLES LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+590,SHIVALIKPRINTS,SHIVALIK PRINTS LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+591,SUMANESTATES,SUMAN ESTATES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+592,HIMADRIKHAN,HIMADRI KHAN,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,2-3 windows
+593,CRYSTALTEAINDIA,CRYSTAL TEA INDIA PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+594,JBMINDUSTRIES,JBM INDUSTRIES LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+595,PRIMESALESCORPORATION,PRIME SALES CORPORATION,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+596,RBDEALERS,R B DEALERS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,2-3 windows
+597,SHRINIVASVASUDEVADEMPO,SHRINIVAS VASUDEVA DEMPO,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+598,SWARNAPUSHPAVANIJYAPRIVATELIMITE,SWARNAPUSHPA VANIJYA PRIVATE LIMITE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,9,2-3 windows
+599,CHAKRADHARITRADELINKPRIVATELIMIT,CHAKRADHARI TRADELINK PRIVATE LIMIT,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,3,2-3 windows
+600,DIVITSECURITY,DIVIT SECURITY,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,13,2-3 windows
+601,MANOTOSHDAS,MANOTOSH DAS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+602,NORTHERNSPIRITS,NORTHERN SPIRITS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+603,VARASINTERNATIONAL,VARAS INTERNATIONAL PRIVATE LIMITED,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,7,2-3 windows
+604,MANVARDEVABHAI,MANVAR DEVABHAI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+605,DEVALKHAMUBHAIMANVAR,DEVAL KHAMUBHAI MANVAR,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+606,ARUNANGSHUMUKHERJEE,ARUNANGSHU MUKHERJEE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,2-3 windows
+607,MRSAURABHBAKLIWAL,MR SAURABH BAKLIWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,2-3 windows
+608,UNNIKRISHNANK,UNNIKRISHNAN K,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+609,BHACHIBENKHAMUBHAIMANVAR,BHACHIBEN KHAMUBHAI MANVAR,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+610,HARIJANHIRIBAI,HARIJAN HIRIBAI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+611,RATHODLAKHIBEN,RATHOD LAKHIBEN,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+612,RANISATIMERCANTILES,RANISATI MERCANTILES PVT. LTD.,2,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,10,2-3 windows
+613,RAIPURBOTLINGCOMPANY,RAIPUR BOTLING COMPANY,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+614,14REELSPLUSLLP,14 REELS PLUS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+615,AALAYACONSTRUCTIONS,AALAYA CONSTRUCTIONS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+616,ADITBUILDWELL,ADIT BUILD WELL PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+617,ALLANACOLDSTORAGE,ALLANA COLD STORAGE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,3,1 window
+618,AMBUJAHOUSINGANDURBANINFRASTRUCTURECO,AMBUJA HOUSING AND URBAN INFRASTRUCTURE CO. LTD.,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+619,ANANTPURAWINDENERGIES,ANANTPURA WIND ENERGIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+620,ANTIQUEINDIA,ANTIQUE INDIA PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+621,APOLLOVINTRADE,APOLLO VINTRADE PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+622,ARSCOATEDSTEEL,ARS COATED STEEL,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+623,ASHOKADEVELOPERS,ASHOKA DEVELOPERS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+624,B2CCONSULTINGLLP,B2C CONSULTING LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+625,BAGDOGRAREALTORS,BAGDOGRA REALTORS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+626,BALAJIREALESTATEVENTURESPRIVATELT,BALAJI REAL ESTATE VENTURES PVT LT,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+627,BDASANDASSOCIATES,B.DAS AND ASSOCIATES PVT. LTD.,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+628,BELLWEYINTERNATIONALCO,BELLWEY INTERNATIONAL CO,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+629,BHAGYANAGARINFRAPROJECTS,BHAGYANAGAR INFRA PROJECTS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+630,BHAGYASREEREALTORS,BHAGYASREE REALTORS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+631,BHASWINIDEVELOPERS,BHASWINI DEVELOPERS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+632,BISHOPSWEEDFOODCRAFTSPRIVATELI,BISHOPS WEED FOOD CRAFTS PRIVATE LI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+633,BORAVELLIBHUPALREDDY,BORAVELLI BHUPAL REDDY,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+634,BORAVELLIRAMULAMMA,BORAVELLI RAMULAMMA,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+635,CANDYSPIRITS,CANDY SPIRITS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+636,CENTURYTEXTILESANDINDUSTRIES,CENTURY TEXTILES AND INDUSTRIES LTD,1,Yes,Aditya Birla Real Estate Limited,ABREL,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,4,1 window
+637,CHAYAREALESTATE,CHAYA REAL ESTATE PVT LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+638,CHITRAKUTHOLDINGS,CHITRAKUT HOLDINGS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,3,1 window
+639,CURATEDLIVINGSOLUTIONSPRIVATELI,CURATED LIVING SOLUTIONS PRIVATE LI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+640,CYBERHOMES,CYBER HOMES,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+641,DAAWATFOODS,DAAWAT FOODS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+642,DESAITRADINGCONSULTANTS,DESAI TRADING CONSULTANTS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+643,DIVYASREEHOLDINGS,DIVYASREE HOLDINGS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+644,DIVYASREENSLINFRASTRUCTURE,DIVYASREE NSL INFRASTRUCTURE PRIVATE LIM ITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+645,DIVYASREESOFTTECHREALTORS,DIVYASREE SOFTTECH REALTORS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+646,DOYENENGINEERINGSERVICES,DOYEN ENGINEERING SERVICES PRIVATE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+647,DYNEREENGINEERING,DYNERE ENGINEERING PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+648,EDELWEISSHOUSINGFINANCE,EDELWEISS HOUSING FINANCE LTD.,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+649,EDELWEISSRURALCORPORATESERVICE,EDELWEISS RURAL CORPORATE SERVICE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+650,FORMSSRINIDHICONSTRUCTIONS,FOR M/S SRI NIDHI CONSTRUCTIONS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+651,FORTUNEESTATEDEVELOPERS,FORTUNE ESTATE DEVELOPERS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+652,FRIGERIOCONSERVAAL,FRIGERIO CONSERVA AL,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,5,1 window
+653,GANGDARIHYDROPOWER,GANGDARI HYDRO POWER PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+654,GANGESJUTE,GANGES JUTE PRIVATE LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+655,GORUKANTIDEVENDERRAO,GORUKANTI DEVENDER RAO,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+656,GORUKANTISURENDERRAO,GORUKANTI SURENDER RAO,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+657,GREENKOASTHAPROJECTSINDIA,GREENKO ASTHA PROJECTS (INDIA) PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+658,GREENKOHIMKAILASHHYDROPOWER,GREENKO HIM KAILASH HYDRO POWER PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+659,GREENKOSOLARPOWERDHARAMAVARAM,GREENKO SOLAR POWER (DHARAMAVARAM) LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+660,GREENKOSRISAIKRISHNAHYDROENERGIES,GREENKO SRI SAI KRISHNA HYDRO ENERGIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+661,GRINIBHRITSOLARPOWER,GRINIBHRIT SOLAR POWER PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+662,HAPPYTATVILLAS,HAPPYTAT VILLAS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+663,HINDTERMINALS,HIND TERMINALS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+664,HITECHSYSTEMSANDSERVICES,HITECH SYSTEMS & SERVICES LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+665,ICONICAPROJECTS,ICONICA PROJECTS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+666,IDEALREALESTATES,IDEAL REAL ESTATES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+667,INOXLEISURE,INOX LEISURE LTD,1,Yes,PVR INOX Limited,PVRINOX,Consumer Discretionary,In its own name,3. Rs 1 to 10 crore,1,1 window
+668,IVLDHUNSERIPETROCHEMINDUSTRIES,IVL DHUNSERI PETROCHEM INDUSTRIES PRIVAT E LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+669,JBENTERPRISE,J B ENTERPRISE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+670,JNSINSTRUMENTS,JNS INSTRUMENTS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,4,1 window
+671,JUBILANTLIFESCIENCES,JUBILANT LIFE SCIENCES LIMITED,1,Yes,Jubilant Pharmova Limited,JUBLPHARMA,Healthcare,In its own name,3. Rs 1 to 10 crore,1,1 window
+672,KANHAVINCOM,KANHA VINCOM PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,4,1 window
+673,KARTHIKEYACONSTRUCTIONS,KARTHIKEYA CONSTRUCTIONS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+674,KMKDEVELOPERSPRIVATELIMITEDASHISHBHAS,KMK DEVELOPERS PVT LTD ASHISH BHAS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+675,LPFSYSTEMS,LPF SYSTEMS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+676,LSDAVARANDCO,L S DAVAR AND CO,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,7,1 window
+677,MIDASPROJECTS,MIDAS PROJECTS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+678,MINDARIKA,MINDARIKA PRIVATE LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,4,1 window
+679,PANACEABIOTECPHARMALIMITEDPHARMACEU,PANACEA BIOTEC PHARMA LTD PHARMACEU,1,Yes,Panacea Biotec Limited,PANACEABIO,No sector label,Through a subsidiary,3. Rs 1 to 10 crore,15,1 window
+680,PARESHCHAMPAKLALSHAH,PARESH CHAMPAKLAL SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+681,PARIBARTANELECTORALTRUST,PARIBARTAN ELECTORAL TRUST,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+682,PATELHIGHWAYMANAGEMENT,PATEL HIGHWAY MANAGEMENT PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+683,PENNARRENEWABLESPRIVATELIMITEDNEWERA,PENNAR RENEWABLES PVT LTD( NEW ERA,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+684,PRADEEPAGGARWAL,PRADEEP AGGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+685,PREMIERPHOTOVOLTAICMEDAKP,PREMIER PHOTOVOLTAIC MEDAK (P)LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+686,PURICONSTRUCTION,PURI CONSTRUCTION PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,4,1 window
+687,RAVENDERRAOGORUKANTI,RAVENDER RAO GORUKANTI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+688,RAYALASEEMAWINDENERGY,RAYALA SEEMA WIND ENERGY PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+689,REGENTELECTROMECH,REGENT ELECTRO MECH PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,2,1 window
+690,RICHAGLOBALEXPORTS,RICHA GLOBAL EXPORTS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+691,RSBROTHERSRETIALINDIA,R.S.BROTHERS RETIAL INDIA PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+692,SAGIVENKATARAMAKRISHNARAJU,SAGI VENKATA RAMAKRISHNA RAJU,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+693,SEIARUSHI,SEI ARUSHI PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+694,SHAURYAVIRCARRIERS,SHAURYAVIR CARRIERS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+695,SHREESALASARPROPERTIESANDFINANCE,SHREE SALASAR PROPERTIES & FINANCE PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,9,1 window
+696,SIDDHARTHDEVELOPERS,SIDDHARTH DEVELOPERS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+697,SLICKSOFTWARESOLUTIONSPRIVATELI,SLICK SOFTWARE SOLUTIONS PRIVATE LI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,17,1 window
+698,SNBMINERALS,SNB MINERALS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,15,1 window
+699,SOMDISTILERIES,SOM DISTILERIES PRIVATE LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+700,SOMDISTILLERIES,SOM DISTILLERIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+701,SOMDISTILLERIESBREWERIES,SOM DISTILLERIES BREWERIES LIMITED,1,Yes,Som Distilleries & Breweries Limited,SDBL,No sector label,In its own name,3. Rs 1 to 10 crore,20,1 window
+702,SRCCHEMICALS,S R C CHEMICALS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,1,1 window
+703,SRDEVELOPERS,SR DEVELOPERS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+704,SREERAYALASEEMAHISTRENGTHHYPO,SREE RAYALASEEMA HI STRENGTH HYPO LTD,1,Yes,Sree Rayalaseema Hi-Strength Hypo Limited,SRHHYPOLTD,No sector label,In its own name,3. Rs 1 to 10 crore,17,1 window
+705,SRIDEVELOPERS,SRI DEVELOPERS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+706,SRIKARTHIKEYADEVELOPERS,SRI KARTHIKEYA DEVELOPERS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+707,SRISIDDARTHACONSTRUCTIONS,SRI SIDDARTHA CONSTRUCTIONS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+708,SRIVILASHYDROTECH,SRIVILAS HYDROTECH PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+709,SSALASARFINANCIALADVISORYSERVICE,SSALASAR FINANCIAL ADVISORY SERVICE PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,9,1 window
+710,SUNDARAMINDUSTRIES,SUNDARAM INDUSTRIES PVT LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+711,SURENDRASTEELS,SURENDRA STEELS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,8,1 window
+712,SUSHILAPATNI,SUSHILA PATNI,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+713,SUVARCHASSOLARPOWER,SUVARCHAS SOLAR POWER PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,14,1 window
+714,SWARNARETHMINERALINDUSTRIES,SWARNARETH MINERAL INDUSTRIES,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+715,TADASWINDENERGY,TADAS WIND ENERGY PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+716,TARGETVINCOM,TARGET VINCOM PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,11,1 window
+717,TECHMAHINDRA,TECH MAHINDRA LTD,1,Yes,Tech Mahindra Limited,TECHM,Information Technology,In its own name,3. Rs 1 to 10 crore,7,1 window
+718,TEGAINDUSTRIESLIMI,TEGA INDUSTRIES LIMI,1,Yes,Tega Industries Limited,TEGA,Industrials,In its own name,3. Rs 1 to 10 crore,20,1 window
+719,THEASSOCIATEDAUTOPARTS,THE ASSOCIATED AUTO PARTS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,20,1 window
+720,THEGANGESMANUFACTURINGCO,THE GANGES MANUFACTURING CO LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+721,TPKPARTNERS,TPK PARTNERS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+722,TRIREMEINFRASTRUCTURRE,TRIREME INFRASTRUCTURRE PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,12,1 window
+723,UTKARSHSFATIK,UTKARSH SFATIK LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,6,1 window
+724,VAIBHAVLAXMICAPITALMARKETPRIVATELIM,VAIBHAV LAXMI CAPITAL MARKET PRIVATE LIM,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,21,1 window
+725,VALLURUPALLIPRABHUKISHORE,VALLURUPALLI PRABHU KISHORE,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,22,1 window
+726,VAMSIRAMSJYOTHILORVEN,VAMSIRAMS JYOTHI LORVEN,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,18,1 window
+727,VASUDHADEVELOPERS,VASUDHA DEVELOPERS,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+728,VENKATPRANEETHDEVELOPRS,VENKAT PRANEETH DEVELOPRS (P) LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+729,VIKASAGGARWAL,VIKAS AGGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+730,VIPULCHAMPAKLALSHAH,VIPUL CHAMPAKLAL SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,3. Rs 1 to 10 crore,19,1 window
+731,JITINDUSTRIALPARKLLP,JIT INDUSTRIAL PARK LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+732,PLUTOFINANCE,PLUTO FINANCE PRIVATE LTD.,2,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,2-3 windows
+733,CREATIVELLP,CREATIVE LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+734,BUILDOXDEVELOPERSLLP,BUILDOX DEVELOPERS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,17,2-3 windows
+735,COALSALECOMPANY,COALSALE COMPANY LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+736,HUBPOWERCOMPANY,HUB POWER COMPANY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+737,ARCHANAPROPERTIES,ARCHANA PROPERTIES P LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+738,JAINENDRAPRAVINCHANDRASHAH,JAINENDRA PRAVINCHANDRA SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+739,JAISUSPENSIONSYSTEMSLLP,JAI SUSPENSION SYSTEMS LLP,2,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,2-3 windows
+740,MUPPANAVENKATARAO,MUPPANA VENKATA RAO,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+741,TEXPORTCREATION,TEXPORT CREATION,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+742,DIPANPSHAH,DIPAN P SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,2-3 windows
+743,RKINFRACORP,R K INFRACORP PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+744,TEJASPSHAH,TEJAS P SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,2-3 windows
+745,CAVALIERTRANSPORTERS,CAVALIER TRANSPORTERS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+746,SHIVSHANKARSECURITIES,SHIV SHANKAR SECURITIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+747,VAIBHAWTIEUP,VAIBHAW TIE UP PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+748,DRHEALTHTECH,DR HEALTHTECH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,2-3 windows
+749,HARINAGARSUGARMILLS,HARINAGAR SUGAR MILLS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,6,1 window
+750,AMDENGINEERINGCONSULTANTS,AMD ENGINEERING CONSULTANTS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+751,CYZACHEM,CYZACHEM PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+752,HITESHDSHAH,HITESH D SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+753,JSKHOTELS,J S K HOTELS P LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+754,MRMAYANKSINGHAL,MR. MAYANK SINGHAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,21,1 window
+755,NIRANJANLALANDSONSHUF,NIRANJAN LAL AND SONS HUF,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+756,PACIFICADEVELOPERSPRIVATELIMITEDREFLECTIO,PACIFICA DEVELOPERS P LTD REFLECTIO,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+757,PRARAMBHSECURITIESPRIVATELIMITEDOWNAC,PRARAMBH SECURITIES PVT LTDOWN A/C,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+758,PRATIKSHADOSHI,PRATIKSHA DOSHI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+759,PUSHKARACOMMOSALES,PUSHKARA COMMOSALES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+760,SATISHCHANDRASHANTILALDOSHIHUF,SATISHCHANDRA SHANTILAL DOSHI HUF,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+761,SEZBIOTECHSERVICES,SEZ BIOTECH SERVICES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+762,SPSINGLACONSTRUCTIONS,S.P. SINGLA CONSTRUCTIONS PRIVATE LTD.,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,1 window
+763,BANSHIDHARVYAPAAR,BANSHIDHAR VYAPAAR PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+764,DEVENCHANDJAIN,DEVEN CHAND JAIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+765,FAIRPLANVINTRADE,FAIRPLAN VINTRADE PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,3,1 window
+766,HIMADRIKHANCOUNTRYSPIRITBOTTLINGPLANTCUMWAREHOUSE,HIMADRI KHAN COUNTRY SPIRIT BOTTLING PLA NT CUM WARE HOUSE,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+767,PRIMUSGLOBALTECHNOLOGIES,PRIMUSGLOBALTECHNOLOGIESPVTLTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,2-3 windows
+768,SANLOGISTICS,SAN LOGISTICS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,2-3 windows
+769,VENUSFINANCIALCONSULTANTS,VENUS FINANCIAL CONSULTANTS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+770,SPICEJET,SPICEJET LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,7,2-3 windows
+771,JAINENDRAPSHAH,JAINENDRA P SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+772,CHAITANYAESTATES,CHAITANYA ESTATES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+773,DIPANPRAVINCHANDRASHAH,DIPAN PRAVINCHANDRA SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+774,MANKINDTRACOM,MANKIND TRACOM PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+775,MEENUCREATIONLLP,MEENU CREATION LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+776,OMVINCOM,OM VINCOM PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+777,ORIENTFASHIONEXPI,ORIENT FASHION EXP (I) PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+778,SARDINDIAPRIVATEL,SARD INDIA PRIVATE L,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+779,DINESHPROJECTS,DINESH PROJECTS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+780,DRMANDEEPSHARMA,DR. MANDEEP SHARMA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,2-3 windows
+781,NARESHHIRALALBHANSALI,NARESH HIRALAL BHANSALI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+782,ABISAGROTECH,ABIS AGROTECH PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,21,1 window
+783,AJAYSARAF,AJAY SARAF,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+784,ANJANIROADLINES,ANJANI ROADLINES,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+785,ARCEDGESBUILDINGINDIALLP,ARCEDGES BUILDING INDIA LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+786,ASHUTOSHJYOTIPRASADTAPARIA,ASHUTOSH JYOTIPRASAD TAPARIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,1 window
+787,BANSALBUSINESS,BANSAL BUSINESS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+788,BANSALUDYOG,BANSAL UDYOG PRIVATE,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+789,BOSECONSTRUCTIONS,BOSE CONSTRUCTIONS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+790,CHANDAINVESTMENTTRADINGCO,CHANDA INVESTMENT TRADING CO. PVT,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+791,CHOWGULEANDCOMPANY,CHOWGULE AND COMPANY PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,12,1 window
+792,DEEPAKKUMARGADDHYAN,DEEPAK KUMAR GADDHYAN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+793,DYNAMICCSBOTTLING,DYNAMIC CS BOTTLING PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,2-3 windows
+794,ELLISBRIDGEESTATES,ELLISBRIDGE ESTATES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+795,ESTEETRANSWAYSPRIVATELIMITE,ESTEE TRANSWAYS PRIVATE LIMITE,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,1 window
+796,FAMYSTERI,FAMY STERI PVT LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,1 window
+797,FORTUNEMETALIKS,FORTUNE METALIKS LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+798,GANDHISECURITIESINVESTMENT,GANDHI SECURITIES INVESTMENT,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+799,GAURAVINTERNATIONAL,M/SGAURAV INTERNATIONAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+800,GHCL,GHCL LTD,1,Yes,GHCL Limited,GHCL,No sector label,In its own name,4. Under Rs 1 crore,2,1 window
+801,GOACARBON,GOA CARBON LTD,1,Yes,Goa Carbon Limited,GOACARBON,No sector label,In its own name,4. Under Rs 1 crore,11,1 window
+802,GOURABROY,GOURAB ROY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+803,JKPAPER,JK PAPER LIMITED,1,Yes,JK Paper Limited,JKPAPER,Commodities,In its own name,4. Under Rs 1 crore,21,1 window
+804,KAMALISPAT,M/S KAMAL ISPAT,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+805,KAUSTUBHVERMA,KAUSTUBH VERMA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+806,KDLIQUORANDFERTILIZER,K D LIQUOR AND FERTILIZER PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+807,LALITGULATI,LALIT GULATI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+808,MAHESHNARAYANKHADE,MAHESH NARAYAN KHADE,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,17,1 window
+809,MAKARANDPLANTATIONS,MAKARAND PLANTATIONS PVT LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,1 window
+810,MANJITKAUR,MANJIT KAUR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+811,MEHERFOUNDATIONSANDCIVILENG,MEHERFOUNDATIONSANDCIVILENGPVT,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+812,MINDAKYORAKU,MINDA KYORAKU LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+813,NAHARBUILDERSANDDEVELOPERS,NAHAR BUILDERS AND DEVELOPERS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+814,NATRAJGOODS,NATRAJ GOODS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+815,PACIFICAINDIAPROJECTS,PACIFICA INDIA PROJECTS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+816,PASURACROPCARE,PASURA CROP CARE PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+817,PAVANKUMARREDDYKUNDURU,PAVANKUMAR REDDY KUNDURU,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,12,1 window
+818,PRABHAKARARAOMANDAVA,PRABHAKARA RAO MANDAVA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+819,PTEJAVARDHANREDDY,P TEJAVARDHAN REDDY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,12,1 window
+820,RAVINDRANATHAREDDYBANDI,RAVINDRANATHA REDDY BANDI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,12,1 window
+821,RICHAANDCO,RICHA & CO,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+822,RITESHENCLAVE,RITESH ENCLAVE PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+823,RMCSWITCHGEARS,RMC SWITCHGEARS LTD,1,Yes,RMC Switchgears Limited,RMC,No sector label,In its own name,4. Under Rs 1 crore,15,1 window
+824,ROOPREKHAVYAPAAR,ROOPREKHA VYAPAAR PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+825,ROSHINIDEVELOPERS,ROSHINI DEVELOPERS PRIVATE LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,1 window
+826,SALASARFINANCIALADVISORYSERVICES,SALASAR FINANCIAL ADVISORY SERVICES,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+827,SEBUILDERSANDREALTORS,S E BUILDERS AND REALTORS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,7,1 window
+828,SHIVAMTRANSCON,SHIVAM TRANSCON PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+829,SIDHARTHAGARWAL,SIDHARTH AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+830,SITARADIAMOND,SITARA DIAMOND PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,1 window
+831,SUNDRAMINDUSTRIES,SUNDRAM INDUSTRIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+832,SYLVANUSBUILDERSANDDEVELOPERSLI,SYLVANUS BUILDERS AND DEVELOPERS LI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+833,TOPNOTCHPROJECTS,TOPNOTCH PROJECTS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+834,UNILIGHTREINSURANCEBROKERS,UNILIGHT REINSURANCE BROKERS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+835,URMILADEVITAPARIA,URMILA DEVI TAPARIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,1 window
+836,VEERARAVEENDRA,VEERA RAVEENDRA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,12,1 window
+837,VIDURGUPTA,VIDUR GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+838,VIPINGUPTA,VIPIN GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+839,VSTOWERSCONTRACTORSPRIVATELIM,VS TOWERS CONTRACTORS PRIVATE LIM,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+840,YOGESHMANNALALAGRAWAL,YOGESH MANNALAL AGRAWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+841,VIDITVACONSTRUCTIONS,VIDITVA CONSTRUCTIONS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+842,MIRANIABUILDERSLLP,MIRANIA BUILDERS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,2-3 windows
+843,SANJAYKUMAR,SANJAY KUMAR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,2-3 windows
+844,ABCINDIA,A B C INDIA LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+845,ARIHANTENTERPRISES,ARIHANT ENTERPRISES,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+846,BANGURSHREE,BANGUR SHREE,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,5,1 window
+847,CMACKERTICH,C MACKERTICH PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+848,GANDHIBROTHERS,GANDHI BROTHERS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,2-3 windows
+849,GMHOLDINGS,G M HOLDINGS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,3,1 window
+850,KMACOMMODITIESLLP,K M A COMMODITIES LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+851,KMDEALERSLLP,K M DEALERS LLP,2,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+852,LEVOCFINANCE,LEVOC FINANCE PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+853,NIRMALDEEPRESOURCES,NIRMALDEEP RESOURCES LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,3,1 window
+854,RITESHNIRMAN,RITESH NIRMAN PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+855,RKVFABTECHINDIA,R K V FABTECH INDIA PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+856,SILVERLINEINVESTMENTCOMPANY,SILVER LINE INVESTMENT COMPANY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+857,SPEEDBUSINESS,SPEED BUSINESS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+858,SUNSHINEFINTRADE,SUNSHINE FINTRADE PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,3,1 window
+859,VPLOILMARKETING,VPL OIL MARKETING PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+860,MMYARNS,M M YARNS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+861,FIOTEXCOTSPIN,FIOTEX COTSPIN PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+862,CLIXSECURITIES,CLIX SECURITIES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+863,DEVASHRINIRMANLLP,DEVASHRI NIRMAN LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+864,JANAMENTERPRISES,JANAM ENTERPRISES,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,5,1 window
+865,NIRAVMAROTI,NIRAV MAROTI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,2-3 windows
+866,RAJESHKUMARAGARWAL,RAJESH KUMAR AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,2-3 windows
+867,SDSLOGISTICS,SDS LOGISTICS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+868,RITESHREALESTATES,RITESH REAL ESTATES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+869,JAYUSHIN,JAY USHIN LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+870,NLBSERVICES,NLB SERVICES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+871,AAYTEELOGISTICS,AAYTEE LOGISTICS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+872,AGARWALMBISHAN,AGARWAL M BISHAN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+873,ALMIGHTYFINANCEANDINVESTMENTP,ALMIGHTY FINANCE AND INVESTMENT P,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,3,1 window
+874,DEEPIRONANDSTEEL,DEEP IRON AND STEEL PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+875,HIGHSTREETCRUISESANDENTERTAINMENT,HIGHSTREET CRUISES AND ENTERTAINMENT PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+876,KAMALMANOHAR,KAMAL MANOHAR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,17,1 window
+877,KISHANMIRANIAAGARWAL,KISHAN MIRANIA AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+878,KULWANTSINGH,KULWANT SINGH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+879,MAHAVIRAVINCOM,MAHAVIRA VINCOM PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,3,1 window
+880,MOTOWNTRADING,MOTOWN TRADING PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,2-3 windows
+881,MRSACHINBAKLIWAL,MR SACHIN BAKLIWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+882,NAMITPURI,NAMIT PURI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+883,OMENCLAVE,OM ENCLAVE PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+884,RAUNAKPROPERTIES,RAUNAK PROPERTIES PVT. LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+885,RITESHVANIJYA,RITESH VANIJYA PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+886,SAGUNTULSYAN,SAGUN TULSYAN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+887,SANBEVERAGES,SAN BEVERAGES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+888,SARITAHANDAEXPORTS,SARITA HANDA EXPORTS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+889,SARITAMIRANIAAGARWAL,SARITA MIRANIA AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,2-3 windows
+890,SEEMAMIRANIAAGARWAL,SEEMA MIRANIA AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,2-3 windows
+891,SREENATHFINVEST,SREENATH FINVEST PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,2-3 windows
+892,SUDHACOMMERCIALCOMPANY,SUDHA COMMERCIAL COMPANY LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+893,VINAYKUMARBHATT,VINAY KUMAR BHATT,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,2-3 windows
+894,ANGELFIBERS,ANGEL FIBERS LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+895,SANVISPINNINGMILLS,SANVI SPINNING MILLS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+896,SOURABHKUMARROY,SOURABH KUMAR ROY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+897,RUPAHSHAH,RUPA H SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+898,ACECOMERCIALCOMPANY,ACE COMERCIAL COMPANY PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+899,ACROPOLISMAINTENANCESERVICES,ACROPOLIS MAINTENANCE SERVICES PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+900,BAPUNAALCOBREW,BAPUNA ALCOBREW PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+901,BINODKUMARMAROTI,BINOD KUMAR MAROTI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+902,BUTTAHOSPITALITIES,BUTTA HOSPITALITIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+903,BYRAPANENISHIVARJUNRAO,BYRAPANENI SHIVARJUN RAO,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+904,CONFIDENTFINANCIALCONSULTANCYPRI,CONFIDENT FINANCIAL CONSULTANCY PRI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,3,1 window
+905,DIWAKARNIGAM,DIWAKAR NIGAM,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+906,HITESHDSHAHHUF,HITESH D SHAH HUF,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+907,HSARAVINDA,H S ARAVINDA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+908,INNOCENTMERCHANDISE,INNOCENT MERCHANDISE PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+909,JUPITERMERCANTILES,JUPITER MERCANTILES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+910,JYOTSNAAGGARWAL,JYOTSNA AGGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+911,KHUSHBUAGGARWAL,KHUSHBU AGGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+912,MAHENDRASPONGEANDPOWER,MAHENDRA SPONGE AND POWER LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,21,1 window
+913,MERLINRECREATION,MERLIN RECREATION PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+914,MOHINDERKUMARJAIN,MOHINDER KUMAR JAIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+915,NITESHKUMARGUPTA,NITESH KUMAR GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+916,PASURAAGRISCIENCESLLP,PASURA AGRI SCIENCES LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+917,PREMAGGARWAL,PREM AGGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+918,PREMAGGARWALANDSONSHUF,PREM AGGARWAL AND SONS HUF,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+919,RAKESHKUMARSHARMA,RAKESH KUMAR SHARMA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+920,RAMOLIDEALERS,RAMOLI DEALERS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+921,RONAKAJMERA,RONAK AJMERA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,5,2-3 windows
+922,SAMMANLALSHERSINGHPAPERSPRIVATELT,SAMMAN LAL SHER SINGH PAPERS PVT LT,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+923,SANDEEPAGGARWAL,SANDEEP AGGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+924,SANDEEPAGGARWALANDSONSHUF,SANDEEP AGGARWAL AND SONS HUF,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+925,SECUREMETERS,SECURE METERS LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,21,1 window
+926,SIANINFRAANDREALCONLLP,SIAN INFRA AND REALCON LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+927,SIDHANTINVESTMENTADVISORY,SIDHANT INVESTMENT ADVISORY PRIVATE,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,3,1 window
+928,SULAVINEYARDS,SULA VINEYARDS PVT LTD,1,Yes,Sula Vineyards Limited,SULA,No sector label,In its own name,4. Under Rs 1 crore,1,1 window
+929,SUNKURUSURESHSUBUDHIJT,SUNKURU SURESH SUBUDHI JT,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+930,USHAAGGARWAL,USHA AGGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+931,VAMONADEVELOPERS,VAMONA DEVELOPERS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+932,VBALAVEERIAHSONS,V BALAVEERIAH SONS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+933,VIPINAGGARWAL,VIPIN AGGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+934,VIPINAGGARWALANDSONSHUF,VIPIN AGGARWAL AND SONS HUF,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+935,WOLKEMINDIA,WOLKEM INDIA LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,21,1 window
+936,TRIBHUVANSPINTEX,TRIBHUVAN SPINTEX PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+937,PREMCHANDGODHA,PREMCHAND GODHA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+938,MSJUGENDRASINGHANDCOMPANY,M S JUGENDRA SINGH AND COMPANY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+939,VINAYAGARWAL,VINAY AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,4+ windows
+940,ABHAYSHUKLA,ABHAY SHUKLA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+941,ANANDSAKHARAMPIMPARKAR,ANAND SAKHARAM PIMPARKAR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,2-3 windows
+942,ASHISHJAIN,ASHISH JAIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+943,ASHOKKUMAR,ASHOK KUMAR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+944,BASANTGAJANANDLAKHOTIYA,BASANT GAJANAND LAKHOTIYA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+945,BMDEALERSLLP,BM DEALERS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+946,BRIJESHBINANI,BRIJESH BINANI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+947,CHARISMACOMBINES,CHARISMA COMBINES PVTLTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+948,CHIKKAHALLISOLARPOWERPROJECTLLP,CHIKKAHALLI SOLAR POWER PROJECT LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+949,CHOUDHARYGARMENTS,CHOUDHARY GARMENTS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+950,DAFFODILGOODS,DAFFODIL GOODS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,3,1 window
+951,DEEPAKMAJJIVENKATA,DEEPAK MAJJI VENKATA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+952,EVERESTENTERPRISE,EVEREST ENTERPRISE,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+953,FRESHBYTEBUILDTECH,FRESHBYTE BUILDTECH PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+954,GURRAMMOUNIKA,GURRAM MOUNIKA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+955,GURRAMRAVI,GURRAM RAVI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+956,HEALTHTECHSOLUTION,HEALTHTECH SOLUTION,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+957,HIREHALLISOLARPOWERPROJECTLLP,HIREHALLI SOLAR POWER PROJECT LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+958,HUNSANKODILLISOLARPOWERPROJECTLLP,HUNSANKODILLI SOLAR POWER PROJECT LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+959,INDIANVALVECALCUTTA,INDIAN VALVE CALCUTTA PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+960,KAMLANGSAWANDVENEERMILLS,KAMLANG SAW & VENEER MILLS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+961,KBDEALERS,K B DEALERS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+962,KBDEALERSLLP,KB DEALERS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+963,KISHANMAGARWALHUF,KISHAN M AGARWAL HUF,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+964,KRBL,KRBL LTD,1,Yes,KRBL Limited,KRBL,Fast Moving Consumer Goods,In its own name,4. Under Rs 1 crore,5,1 window
+965,LILACMERCHANDISE,LILAC MERCHANDISE PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,3,1 window
+966,MADAMAGERISOLARPOWERPROJECTLLP,MADAMAGERI SOLAR POWER PROJECT LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+967,MANJUSHREESOMANI,MANJU SHREE SOMANI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+968,NATURALRESIDENCYLLP,NATURAL RESIDENCY LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+969,PARAMJITSINGHSOJAGJITSINGH,PARAMJIT SINGH S O JAGJIT SINGH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+970,RAJEEVKUMARJAIN,RAJEEV KUMAR JAIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+971,RAJENDRAAGARWAL,RAJENDRA AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+972,RAMANSHARMA,RAMAN SHARMA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+973,RAMESHKRISHNAENGINEERS,RAMESH KRISHNA ENGINEERS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+974,SHYAMSUNDARBAHETY,SHYAM SUNDAR BAHETY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+975,SOPANRAOBALKRISHNADHASALAGROPRODUCTS,SOPANRAO BALKRISHNA DHASAL AGRO PRODUCTS LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,17,1 window
+976,SRINIVASHBINANI,SRINIVASH BINANI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+977,SUDSARBUILDSPACELLP,SUDSAR BUILDSPACE LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+978,VENKATESHNARAYANREDDY,VENKATESH NARAYAN REDDY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+979,KONERURAVITEJA,KONERU RAVITEJA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,12,1 window
+980,LOKESHKUMAR,LOKESH KUMAR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,12,1 window
+981,SRIYANTRAASSOCIATES,SRI YANTRA ASSOCIATES,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,12,1 window
+982,INDUSINDUSTRIALTEC,INDUS INDUSTRIAL TEC,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,12,1 window
+983,INDUSORGANICS,INDUS ORGANICS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,12,1 window
+984,DHRUVCOTTONPROCESSING,DHRUV COTTON PROCESSING PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+985,RAMKRISHNACOTSPIN,RAMKRISHNA COTSPIN PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+986,PERFECTINVESTMENTCONSULTANCYPRIV,PERFECT INVESTMENT CONSULTANCY PRIV,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,3,1 window
+987,PRAMODBAJORIA,PRAMOD BAJORIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,2-3 windows
+988,RAJESHSHARMA,RAJESH SHARMA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,2-3 windows
+989,YOGESHMANPURIA,YOGESH MANPURIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+990,DHARMENDRAJAYANTILALVORA,DHARMENDRA JAYANTILAL VORA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+991,RAGHAVCOTSPIN,RAGHAV COTSPIN PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+992,ALOKKUMARSOMANI,ALOK KUMAR SOMANI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+993,AMITSOMANI,AMIT SOMANI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+994,DEMPOINDPRIVATELIMITEDNAVHINDPAPERSANDPUB,DEMPO IND PVT LTD NAVHIND PAPERSAND PUB,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+995,DHARMENDRAVORA,DHARMENDRA VORA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+996,HIMANGAMERCANTILES,HIMANGA MERCANTILES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+997,JYOTILADHA,JYOTI LADHA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+998,KAUSHALENDERAGGARWAL,KAUSHALENDER AGGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+999,KUSUMMAROTI,KUSUM MAROTI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+1000,MRF,M R F LIMITED,1,Yes,MRF Limited,MRF,Consumer Discretionary,In its own name,4. Under Rs 1 crore,2,1 window
+1001,MUKUNDBINANI,MUKUND BINANI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1002,MYRIADDEVELOPERS,MYRIAD DEVELOPERS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1003,PARIKSHITSOMANI,PARIKSHIT SOMANI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1004,PREETIBINANI,PREETI BINANI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1005,PREETIMAROTI,PREETI MAROTI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+1006,SALASARSAREES,SALASAR SAREES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1007,SIDDHARTHMATHUR,SIDDHARTH MATHUR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+1008,SKYWORLDDEVELOPERSLLP,SKYWORLD DEVELOPERS LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1009,SUSTAINABLESPINNINGANDCOMMODITIES,SUSTAINABLE SPINNING AND COMMODITIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+1010,SHINECOTSPIN,SHINE COTSPIN PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+1011,ANILKUMARMALAWAT,ANIL KUMAR MALAWAT,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+1012,RISHABHKHEMKAISHWARCHANDKHEMK,RISHABH KHEMKA / ISHWAR CHAND KHEMK,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,2-3 windows
+1013,RVSUBRAHAMANYAMISTAMSETTY,R V SUBRAHAMANYAM ISTAMSETTY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1014,SANDEEPJHUNJHUNWALA,SANDEEP JHUNJHUNWALA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1015,ISTAMSETTYSONY,ISTAMSETTY SONY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1016,VIVEKAGARWAL,VIVEK AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+1017,KIRTANAJMERA,KIRTAN AJMERA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,5,2-3 windows
+1018,AAKANKSHABAHETY,AAKANKSHA BAHETY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1019,ABHISHEKKAUSHIK,ABHISHEK KAUSHIK,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+1020,ABHISHEKTIBREWAL,ABHISHEK TIBREWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1021,AMANJAISWAL,AMAN JAISWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+1022,ANKITBAHETY,ANKIT BAHETY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1023,ASHISHAGARWAL,ASHISH AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+1024,ASHOKCHOUDHARY,ASHOK CHOUDHARY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+1025,AVIGHNAMEDITECHSOLUTIONS,AVIGHNA MEDITECH SOLUTIONS PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1026,AVIGHNASOLUTIONS,AVIGHNA SOLUTIONS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1027,BIJAYRATANBAHETY,BIJAY RATAN BAHETY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1028,BINODKUMARAGARWAL,BINOD KUMAR AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1029,BISHANMAGARWAL,BISHAN M AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,1 window
+1030,BMAMERCHANDISELLP,B M A MERCHANDISE LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+1031,GAURAVBAHETY,GAURAV BAHETY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1032,GEOJITINVESTMENTSERVICES,GEOJIT INVESTMENT SERVICES LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,7,1 window
+1033,GLOWINGFERNHIGHRISELLP,GLOWING FERN HIGHRISE LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+1034,GPCFOODS,GPC FOODS PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+1035,INDIAEXPOSITIONMART,INDIA EXPOSITION MART LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1036,KISHANMAGARWAL,KISHAN M AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,1 window
+1037,LEPTONSOFTWAREEXPORTANDRESEARCH,LEPTON SOFTWARE EXPORT AND RESEARCH PRIVATE LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,5,1 window
+1038,MANITHEJENTERPRISES,MANITHEJ ENTERPRISES,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1039,MIRANIACOMPLEXLLP,MIRANIA COMPLEX LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1040,MRANUJGOENKA,MR ANUJ GOENKA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+1041,MRBALKISHANGOENKA,MR. BAL KISHAN GOENKA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+1042,MRKAUKUNTLAVENUGOPAL,MR. KAUKUNTLA VENU GOPAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,17,1 window
+1043,MRNISHANTKYADAV,MR. NISHANT K YADAV,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1044,MRPANKAJKUMARGUPTA,MRPANKAJKUMARGUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+1045,MRSSUSHILAGOENKA,MRS. SUSHILA GOENKA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+1046,MRVIJAYKUMARGOYAL,MR. VIJAY KUMAR GOYAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1047,MSSHIPRAGOENKA,MS. SHIPRA GOENKA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+1048,NEHABAHETY,NEHA BAHETY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1049,OCEANSPARKLE,OCEAN SPARKLE LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1050,PRATIBHAAGARWAL,PRATIBHA AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+1051,PRAVEENBAHETY,PRAVEEN BAHETY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1052,PREMRATANBAHETY,PREM RATAN BAHETY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1053,RAJEEVKUMARSHARMA,RAJEEV KUMAR SHARMA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1054,RAJIVSSOMANI,RAJIV S SOMANI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1055,RAVLONPROPERTIES,RAVLON PROPERTIES PVT LTD.,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+1056,SANDEEPKUMARSULTANIAJT1,SANDEEP KUMAR SULTANIA (JT1),1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1057,SANJAYAGARWAL,SANJAY AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1058,SANJAYJAIN,SANJAY JAIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1059,SANTOSHGOYAL,SANTOSH GOYAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+1060,SGAGARWALANDCO,S G AGARWAL & CO,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+1061,SHAHABRIZVI,SHAHAB RIZVI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1062,SHREERATANBAHETY,SHREE RATAN BAHETY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1063,SKSUPPLYCHAINSOLUTIONS,S K SUPPLY CHAIN SOLUTIONS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+1064,SKTRADERS,S K TRADERS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+1065,SKTRADINGCO,S K TRADING CO.,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,14,1 window
+1066,SURBHIAGARWAL,SURBHI AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1067,TULIPRESIDENCYLLP,TULIP RESIDENCY LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1068,UTSAVENCLAVELLP,UTSAV ENCLAVE LLP,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+1069,VIJAYKUMARGOYAL,VIJAY KUMAR GOYAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+1070,VIKASHGUPTA,VIKASH GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+1071,VINEETNANDA,VINEET NANDA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,16,1 window
+1072,ANILCHANDAK,ANIL CHANDAK,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1073,BMWINFOTECH,BMW INFOTECH PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1074,KARTIKEYAINFRA,KARTIKEYA INFRA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1075,MRDEEPAKKHEMKA,MR. DEEPAK KHEMKA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,13,2-3 windows
+1076,PANKAJPERIWAL,PANKAJ PERIWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1077,PREMIERPLASTICINDUSTRIES,PREMIER PLASTIC INDUSTRIES,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1078,SRIVIGNEWARACONSTRUCTIONS,SRI VIGNEWARA CONSTRUCTIONS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1079,NEERAJGANDHI,NEERAJ GANDHI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,2-3 windows
+1080,SUSHILKUMARKOTHARI,SUSHIL KUMAR KOTHARI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+1081,ANANDPIMPARKAR,ANAND PIMPARKAR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1082,ANUBHAVCHANDAK,ANUBHAV CHANDAK,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1083,GANGADASUBASIVIREDDY,GANGADASU BASIVI REDDY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1084,RAVINDERAGARWAL,RAVINDER AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1085,SREEKRUTHI,SREE KRUTHI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1086,CHENNAMANAGATHIHALLISOLARPOWERPROJECT,CHENNAMANAGATHIHALLI SOLAR POWER PROJECT,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+1087,ARUNKUMARJOSHI,ARUN KUMAR JOSHI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+1088,ATULKUMARSINGH,ATUL KUMAR SINGH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1089,HEMANTLAKHOTIA,HEMANT LAKHOTIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1090,JOSYULAVENKATESH,JOSYULA VENKATESH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,2-3 windows
+1091,VIKASHNAHATA,VIKASH NAHATA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1092,VIVEKBANSAL,VIVEK BANSAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1093,ANUJKUMARJAIN,ANUJ KUMAR JAIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1094,ASHISHKHANDELWAL,ASHISH KHANDELWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1095,BHARATAJMERA,BHARAT AJMERA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,5,2-3 windows
+1096,DEEPAKKUMARAGARWAL,DEEPAK KUMAR AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+1097,MUKESHAJMERA,MUKESH AJMERA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,5,2-3 windows
+1098,TILAKAJMERA,TILAK AJMERA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,5,2-3 windows
+1099,VINITGUPTA,VINIT GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1100,ACHINTMAHESHWARI,ACHINT MAHESHWARI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1101,ALARAMANJANEYULU,ALA RAMANJANEYULU,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1102,AMARKRISHNASAJJA,AMAR KRISHNA SAJJA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1103,ANILKUMARKEDIA,ANIL KUMAR KEDIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1104,BHAWNAAGARWAL,BHAWNA AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1105,BHUDUTTJANGID,BHUDUTT JANGID,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+1106,BRINDABANNASKAR,BRINDABAN NASKAR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+1107,CHANDAKASANYASIRAO,CHANDAKA SANYASI RAO,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1108,DEMPOINDUSTRIES,DEMPO INDUSTRIES PVT LTD,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1109,DINESHKUMARLAKHANPAL,DINESH KUMAR LAKHANPAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+1110,GCHANDRASHEKHAR,G CHANDRASHEKHAR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1111,GOURAVRAJESHMUNDHRA,GOURAV RAJESH MUNDHRA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1112,GOWREDDYHARIPRASADREDDY,GOWREDDY HARIPRASAD REDDY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1113,GUPTAVARUN,GUPTA VARUN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+1114,HARIPRASADAGARWAL,HARI PRASAD AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1115,ISHANIBHAVIKAJMERA,ISHANI BHAVIK AJMERA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+1116,JASWANTKUMARSETHIA,JASWANT KUMAR SETHIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1117,KAMNACOMMERCIAL,KAMNA COMMERCIAL PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1118,KOTESWARRAOGULLAPALLY,KOTESWAR RAO GULLAPALLY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1119,MONIKA,MONIKA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1120,MRISHANTGUPTA,MR. ISHANT GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1121,MRRAJDEEPAKVARSHNEY,MR RAJ DEEPAK VARSHNEY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1122,MRSLILADEVISULTANIA,MRS LILA DEVI SULTANIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1123,NARAYANPODDAR,NARAYAN PODDAR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1124,NIDHISOMANI,NIDHI SOMANI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1125,NIKHILSUNILMUNDHRA,NIKHIL SUNIL MUNDHRA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1126,NITINBANSAL,NITIN BANSAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1127,PAPPIREDDYKISHOREKUMARREDDY,PAPPI REDDY KISHORE KUMAR REDDY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1128,PEDDIREDDYRAMANJANEYAREDDY,PEDDIREDDY RAMANJANEYA REDDY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1129,POORVIDUGARAJMERA,POORVI DUGAR AJMERA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,5,2-3 windows
+1130,RACHITKAILASHMUNDHRA,RACHIT KAILASH MUNDHRA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1131,RAHULCHOUDHARY,RAHUL CHOUDHARY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1132,RAJKAMALDRUGS,RAJ KAMAL DRUGS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+1133,REPALLYASHOK,REPALLY ASHOK,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1134,SANGIREDDYTHIRUPATHIREDDY,SANGIREDDY THIRUPATHI REDDY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1135,SAURABHJAIN,SAURABH JAIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+1136,SRABANIROY,SRABANI ROY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,12,1 window
+1137,SUKRITIGUPTABAHETY,SUKRITI GUPTA BAHETY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1138,SUMITRADEVIAGARWAL,SUMITRA DEVI AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1139,SUNDEEPJHUNJHUNWALA,SUNDEEP JHUNJHUNWALA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1140,SWAPNACHENNAVARAM,SWAPNA CHENNAVARAM,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1141,TANUSHREESOMANI,TANUSHREE SOMANI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1142,UTKARSHJAIN,UTKARSH JAIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1143,VASSUDEVADEMPOFAMILYPRIVATETRUST,VASSUDEVA DEMPO FAMILY PRIVATE TRUST,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1144,VIKASHJHUNJHUNWALA,VIKASH JHUNJHUNWALA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1145,VIKRAMKUMARKHAITAN,VIKRAM KUMAR KHAITAN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1146,VIKRAMSINGH,VIKRAM SINGH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+1147,MANOJKUMARAGARWAL,MANOJ KUMAR AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+1148,ABHISHEKRATHI,ABHISHEK RATHI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1149,AMRITAAGARWAL,AMRITA AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,2-3 windows
+1150,BIMALAPRASANNASINGHROY,BIMALA PRASANNA SINGH ROY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1151,MANDADIRAMULU,MANDADI RAMULU,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1152,MANISHKUMARKHAKHOLIA,MANISH KUMAR KHAKHOLIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1153,POLINAGANESWARARAO,POLINA GANESWARARAO,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1154,PSHIVASHANKARREDDY,P SHIVA SHANKAR REDDY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1155,RAHULGUPTA,RAHUL GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1156,RAHULTULSIAN,RAHUL TULSIAN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1157,SANJAYKUMARSINHA,SANJAY KUMAR SINHA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,2-3 windows
+1158,SKINFRA,SK INFRA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1159,SUMANAGARWAL,SUMAN AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,9,1 window
+1160,VINEETGUPTA,VINEET GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1161,ANSHULGADIA,ANSHUL GADIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1162,ASHOKDALMIA,ASHOK DALMIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1163,ASISHRAHA,ASISH RAHA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1164,AYUSHJAIN,AYUSH JAIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1165,DEEPAKKHEMKA,DEEPAK KHEMKA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1166,DINESHKUMARAGARWALLA,DINESH KUMAR AGARWALLA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,17,1 window
+1167,PAYELAGARWAL,PAYEL AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1168,PONUGOTIHEMENDARRAO,PONUGOTI HEMENDAR RAO,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1169,RAHULBHUWANIA,RAHUL BHUWANIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1170,RAVIKUMARSHARMA,RAVI KUMAR SHARMA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1171,SANJAYJHUNJHUNWALA,SANJAY JHUNJHUNWALA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1172,SUKHBIRSINGH,SUKHBIR SINGH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1173,NISHANTSARAFF,NISHANT SARAFF,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1174,UTTAMKUMARGHOSH,UTTAM KUMAR GHOSH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1175,ABHINAVJAIN,ABHINAV JAIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+1176,AJITKUMARJAIN,AJIT KUMAR JAIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1177,AMITGUPTA,AMIT GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+1178,ARUNKUMARGANERIWALA,ARUN KUMAR GANERIWALA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1179,BAPPADITYAROY,BAPPADITYA ROY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1180,CHUDAYASANKAR,CH UDAYA SANKAR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1181,CVSRINIVASA,CV SRINIVASA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1182,HARSHITCHHABRA,HARSHIT CHHABRA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+1183,HIMANSHURAJNIKANTSHAH,HIMANSHU RAJNIKANT SHAH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1184,MADHUMITASAH,MADHUMITA SAH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+1185,MANISHAGARWAL,MANISH AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1186,NAVARUNSEN,NAVARUN SEN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1187,PARESHAJMERA,PARESH AJMERA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+1188,PRAHLADSHARMA,PRAHLAD SHARMA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1189,RAMAWATARSHARMA,RAMAWATAR SHARMA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1190,RAMESHTAPARIA,RAMESH TAPARIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1191,RRKABEL,R R KABEL LIMITED,1,Yes,R R Kabel Limited,RRKABEL,Industrials,In its own name,4. Under Rs 1 crore,18,1 window
+1192,RSURYANARAYNARAJU,R SURYA NARAYNARAJU,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1193,TSIRISHBABU,T SIRISH BABU,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1194,VAIBHAVBHUTANI,VAIBHAV BHUTANI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1195,VINAYKUMARGANERIWAL,VINAY KUMAR GANERIWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1196,BASUDEVAGARWAL,BASUDEV AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1197,CHANDANAGARWAL,CHANDAN AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+1198,PRADIPKUMARDAS,PRADIP KUMAR DAS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1199,ROHITAGARWAL,ROHIT AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1200,AMITAGARWAL,AMIT AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1201,ANKITAGARWAL,ANKIT AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1202,DEEPAKGURUM,DEEPAK GURUM,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1203,GRAUERAMPWEILINDIA,GRAUER AMP WEIL INDIA LIMITED,1,Yes,Grauer & Weil India Limited,GRAUWEIL,No sector label,In its own name,4. Under Rs 1 crore,1,1 window
+1204,HARSHITKOTHARI,HARSHIT KOTHARI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1205,JAYANTAKUMARDAS,JAYANTA KUMAR DAS,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1206,RAHULAGARWAL,RAHUL AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1207,RAJESHJAIN,RAJESH JAIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1208,RAJIVKUMARJHA,RAJIV KUMAR JHA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1209,RUMAGHATAK,RUMA GHATAK,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+1210,SANJIBCHAKRABORTY,SANJIB CHAKRABORTY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,18,1 window
+1211,SHIRISHBAJAJ,SHIRISH BAJAJ,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1212,SOHANSARAF,SOHAN SARAF,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1213,SUBHASHCHANDRAGUPTA,SUBHASH CHANDRA GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1214,VISHALKOTHARI,VISHAL KOTHARI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1215,YOGESHGARODIA,YOGESH GARODIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1216,ANANDAGARWAL,ANAND AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,10,1 window
+1217,BHAWNAKASAT,BHAWNA KASAT,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,4,1 window
+1218,SANDEEPKHANNAANDASSOCIATES,SANDEEP KHANNA AND ASSOCIATES,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1219,GOURAVKUMAR,GOURAV KUMAR,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1220,VIKASKUMARGARG,VIKAS KUMAR GARG,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,1,1 window
+1221,ANANDAGRAWAL,ANAND AGRAWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,17,1 window
+1222,RITESHAGARWAL,RITESH AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,13,1 window
+1223,MRABHIJEETSOLOMANKAMBLE,MR. ABHIJEET SOLOMAN KAMBLE,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,2,1 window
+1224,MRGIRIDARANMANIVANNAN,MR GIRIDARAN MANIVANNAN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1225,MRBISWAJITGHOSH,MR. BISWAJIT GHOSH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+1226,ADWITAFINVEST,ADWITA FINVEST PRIVATE LIMITED,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,11,1 window
+1227,ANKURSINGHALSOSHANILSIN,ANKUR SINGHAL S O SH ANIL SIN,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1228,ARAVINDS,ARAVIND S,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window
+1229,DAMININATH,DAMINI NATH,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,17,1 window
+1230,KUNALGUPTA,KUNAL GUPTA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,22,1 window
+1231,MRSAMEERBHATIA,MR. SAMEER BHATIA,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,20,1 window
+1232,NRAMAMOORTHY,N RAMAMOORTHY,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,8,1 window
+1233,PAWANAGARWAL,PAWAN AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,15,1 window
+1234,POONAMAGARWAL,POONAM AGARWAL,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,6,1 window
+1235,PUNITDEVENDRABHAIBHANDERI,PUNIT DEVENDRABHAI BHANDERI,1,No,Not a listed company,,Not a listed company,Not a listed company,4. Under Rs 1 crore,19,1 window

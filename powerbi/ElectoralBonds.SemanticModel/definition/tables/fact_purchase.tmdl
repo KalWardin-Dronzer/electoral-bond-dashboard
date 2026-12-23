@@ -1,0 +1,198 @@
+table fact_purchase
+	lineageTag: b9a3d6fa-330a-5b21-92e3-4f9ee8fd1acc
+
+	/// Face value of the bonds in Rs crore. 1 crore = 10 million.
+	measure 'Value (Rs crore)' = DIVIDE ( SUM ( fact_purchase[amount_rs] ), 10000000 )
+		formatString: #,0
+		displayFolder: Basics
+		lineageTag: 50405856-1c87-5371-89b0-48733efacb55
+
+	/// Number of bonds bought.
+	measure Bonds = COUNTROWS ( fact_purchase )
+		formatString: #,0
+		displayFolder: Basics
+		lineageTag: 44b98daf-e0ae-5f10-9919-60a459393f9f
+
+	/// Buyers after merging spellings of the same name.
+	measure Buyers = DISTINCTCOUNT ( fact_purchase[buyer_id] )
+		formatString: #,0
+		displayFolder: Basics
+		lineageTag: 58234442-4b73-5195-99f9-c42f2ba3efdd
+
+	/// Separate periods in which bonds were sold.
+	measure 'Sale windows' = DISTINCTCOUNT ( fact_purchase[window_id] )
+		formatString: #,0
+		displayFolder: Basics
+		lineageTag: 15a2d9d4-af50-55b1-aa8a-83320ecb710e
+
+	/// Value in the previous fiscal year.
+	measure 'Value, previous FY' = CALCULATE ( [Value (Rs crore)], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+		formatString: #,0
+		displayFolder: Basics
+		lineageTag: 06df89d0-be36-5feb-9dca-e0d485842c95
+
+	/// Growth over the previous fiscal year.
+	measure 'Change on previous FY' = DIVIDE ( [Value (Rs crore)] - [Value, previous FY], [Value, previous FY] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Basics
+		lineageTag: d7c897c7-62f8-5d25-86e0-3c30fc456af3
+
+	/// Share of value bought by the ten largest buyers in the current selection.
+	measure 'Top 10 buyers share' =
+			VAR Top10 = TOPN ( 10, VALUES ( fact_purchase[buyer_id] ), [Value (Rs crore)], DESC, fact_purchase[buyer_id], ASC )
+			RETURN DIVIDE ( CALCULATE ( [Value (Rs crore)], KEEPFILTERS ( Top10 ) ), [Value (Rs crore)] )
+		formatString: 0.0%
+		displayFolder: Concentration
+		lineageTag: 212c2c30-d16f-577d-aca4-b2266657b823
+
+	/// Smallest number of buyers whose purchases add up to half of the value.
+	measure 'Buyers making half of value' =
+			VAR HalfOfValue = 0.5 * [Value (Rs crore)]
+			VAR BuyerValue = ADDCOLUMNS ( VALUES ( fact_purchase[buyer_id] ), "@Value", [Value (Rs crore)] )
+			VAR RunningTotal =
+				ADDCOLUMNS (
+					BuyerValue,
+					"@Running",
+						SUMX (
+							WINDOW ( 1, ABS, 0, REL, BuyerValue, ORDERBY ( [@Value], DESC, fact_purchase[buyer_id], ASC ) ),
+							[@Value]
+						)
+				)
+			RETURN COUNTROWS ( FILTER ( RunningTotal, [@Running] - [@Value] < HalfOfValue ) )
+		formatString: #,0
+		displayFolder: Concentration
+		lineageTag: bcc1c34f-3cb4-5a1a-96b7-e6ee289afc2f
+
+	/// Share of the buyers in the current selection.
+	measure 'Share of buyers' = DIVIDE ( [Buyers], CALCULATE ( [Buyers], ALLSELECTED ( dim_buyer ) ) )
+		formatString: 0.0%
+		displayFolder: Concentration
+		lineageTag: c30d496a-125d-5773-bcdf-bf8f5fd1db0f
+
+	/// Share of the value in the current selection.
+	measure 'Share of value' = DIVIDE ( [Value (Rs crore)], CALCULATE ( [Value (Rs crore)], ALLSELECTED ( dim_buyer ) ) )
+		formatString: 0.0%
+		displayFolder: Concentration
+		lineageTag: 0488e2c8-7ab2-5173-9599-5eec8b0b75fd
+
+	/// Share of value bought in the largest denomination.
+	measure 'Rs 1 crore bonds share' = DIVIDE ( CALCULATE ( [Value (Rs crore)], fact_purchase[amount_rs] = 10000000 ), [Value (Rs crore)] )
+		formatString: 0.0%
+		displayFolder: Concentration
+		lineageTag: c847eb93-882a-5b7c-a74a-85157ab79af9
+
+	/// Buyers whose first purchase in this data falls in the current selection.
+	measure 'New buyers' =
+			VAR ThisWindow = VALUES ( fact_purchase[window_id] )
+			RETURN COUNTROWS ( FILTER ( SUMMARIZE ( fact_purchase, dim_buyer[buyer_id], dim_buyer[first_window_id] ), dim_buyer[first_window_id] IN ThisWindow ) )
+		formatString: #,0
+		displayFolder: Buyers over time
+		lineageTag: 25179514-cc00-579a-aecc-4f61ed07e097
+
+	/// Buyers who had already bought in an earlier window.
+	measure 'Returning buyers' = [Buyers] - [New buyers]
+		formatString: #,0
+		displayFolder: Buyers over time
+		lineageTag: 42662b02-54ac-5e8a-b4b1-6b74cb7acfd4
+
+	/// Share of value from buyers who bought in two or more windows.
+	measure 'Repeat buyers share of value' = DIVIDE ( CALCULATE ( [Value (Rs crore)], KEEPFILTERS ( dim_buyer[repeat_band] <> "1 window" ) ), [Value (Rs crore)] )
+		formatString: 0.0%
+		displayFolder: Buyers over time
+		lineageTag: 67fd69c1-ed1b-5824-9855-9b5a17ae4872
+
+	/// Value bought by NSE-listed companies, directly or through majority-owned subsidiaries.
+	measure 'Listed value (Rs crore)' = CALCULATE ( [Value (Rs crore)], KEEPFILTERS ( dim_buyer[is_listed] = "Yes" ) )
+		formatString: #,0
+		displayFolder: Listed companies
+		lineageTag: c1334330-c378-5525-ac62-4ce55c5348c4
+
+	/// Listed companies as a share of all purchases in the selected period.
+	measure 'Listed share of all purchases' = DIVIDE ( [Listed value (Rs crore)], CALCULATE ( [Value (Rs crore)], REMOVEFILTERS ( dim_buyer ) ) )
+		formatString: 0.0%
+		displayFolder: Listed companies
+		lineageTag: 3861c0ef-a84a-5056-9f06-3fa00e7c6bf4
+
+	/// Number of NSE-listed companies with purchases.
+	measure 'Listed companies' = CALCULATE ( DISTINCTCOUNT ( dim_buyer[nse_symbol] ), fact_purchase, KEEPFILTERS ( dim_buyer[is_listed] = "Yes" ) )
+		formatString: #,0
+		displayFolder: Listed companies
+		lineageTag: 8bdf695e-3e3f-549d-93ba-b353b3671256
+
+	/// Share of listed-company value bought by a subsidiary.
+	measure 'Bought through subsidiaries' = DIVIDE ( CALCULATE ( [Listed value (Rs crore)], KEEPFILTERS ( dim_buyer[attribution] = "Through a subsidiary" ) ), [Listed value (Rs crore)] )
+		formatString: 0.0%
+		displayFolder: Listed companies
+		lineageTag: 6bdc4c3c-4665-51d2-a3fb-75819461c04e
+
+	/// Sentence shown on the Overview page.
+	measure 'Overview takeaway' = [Buyers making half of value] & " of " & FORMAT ( [Buyers], "#,0" ) & " buyers account for half of the value. The ten largest account for " & FORMAT ( [Top 10 buyers share], "0%" ) & "."
+		displayFolder: Text
+		lineageTag: be8149b8-af8a-53c7-8fe6-06f3e1aa0f9a
+
+	/// Sentence shown on the Listed companies page.
+	measure 'Listed takeaway' = FORMAT ( [Listed companies], "#,0" ) & " listed companies bought " & FORMAT ( [Listed share of all purchases], "0%" ) & " of the value, and " & FORMAT ( [Bought through subsidiaries], "0%" ) & " of that was bought by subsidiaries."
+		displayFolder: Text
+		lineageTag: 9a68dec1-e359-56e8-b495-7361912d3c67
+
+	/// Sentence shown on the Buyer behaviour page.
+	measure 'Behaviour takeaway' =
+			VAR Few = CALCULATETABLE ( VALUES ( fact_purchase[buyer_id] ), KEEPFILTERS ( dim_buyer[repeat_band] = "4+ windows" ) )
+			RETURN "Buyers active in four or more windows are " & FORMAT ( DIVIDE ( COUNTROWS ( Few ), [Buyers] ), "0%" ) & " of buyers but " & FORMAT ( DIVIDE ( CALCULATE ( [Value (Rs crore)], KEEPFILTERS ( Few ) ), [Value (Rs crore)] ), "0%" ) & " of the value."
+		displayFolder: Text
+		lineageTag: e2e9f350-17c0-5606-91d2-d1d400a1608b
+
+	column bond_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e2cdd6d7-8a1d-5e0e-84fe-5c496d6edae8
+		summarizeBy: none
+		sourceColumn: bond_id
+
+	column purchase_date
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		lineageTag: 31cfd74f-cc01-5c31-b00e-e1fd40ff1baf
+		summarizeBy: none
+		sourceColumn: purchase_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column window_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ce7c5b4e-c95e-5890-b34a-42c76b8a16bd
+		summarizeBy: none
+		sourceColumn: window_id
+
+	column buyer_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 692e0f99-697b-5228-ac3b-0996afa19307
+		summarizeBy: none
+		sourceColumn: buyer_id
+
+	column amount_rs
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 7f09b1d3-986e-564b-8137-6c073b35cea6
+		summarizeBy: none
+		sourceColumn: amount_rs
+
+	partition fact_purchase = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_purchase.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"bond_id", Int64.Type}, {"purchase_date", type date}, {"window_id", Int64.Type}, {"buyer_id", Int64.Type}, {"amount_rs", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

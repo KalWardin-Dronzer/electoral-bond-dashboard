@@ -1,0 +1,6 @@
+step_no,step,rows_count
+1,Rows in the raw file,19207
+2,Blank rows removed,336
+3,Bonds loaded,18871
+4,Purchaser spellings,1316
+5,Buyers after name cleaning,1235
